@@ -1,0 +1,114 @@
+import { Bars } from "@/components/figures/bars";
+import { Flow } from "@/components/figures/flow";
+import { ReminderHours } from "@/components/figures/calculators";
+import { ScanCallout } from "@/components/post/scan-callout";
+
+export const lead =
+  "Accountancy firms name chasing missing client information as the top cause of peak workload. Fix the intake before you reach for AI. Then let software draft the reminders, and let a person approve them.";
+
+export const sources = [
+  {
+    "name": "Exact MKB Barometer 2026, Accountancy report (vendor data, fieldwork by Markteffect, PDF in Dutch)",
+    "href": "https://files.exact.com/static/web/pdf/mkb-barometer/2026/Rapport%20MKB%20Barometer%202026%20NL%20-%20Accountancy.pdf"
+  },
+  {
+    "name": "Accountancy Vanmorgen, Visionplanner/Markteffect survey (11 Nov 2025, vendor data)",
+    "href": "https://www.accountancyvanmorgen.nl/2025/11/11/accountancy-onder-druk-technologische-adoptie-en-personeelstekort-grootste-uitdagingen/"
+  },
+  {
+    "name": "Accountancy Vanmorgen, PKIsigning (branded content, 7 Jul 2026)",
+    "href": "https://www.accountancyvanmorgen.nl/2026/07/07/partner-pkisigning-accountants-verliezen-onnodig-veel-tijd-aan-het-compleet-krijgen-van-dossiers/"
+  },
+  {
+    "name": "Accountancy Vanmorgen, Conjunctuurenquête on automation and staff shortage (30 May 2025)",
+    "href": "https://www.accountancyvanmorgen.nl/2025/05/30/accountants-maken-meeste-werk-van-automatisering-als-oplossing-personeelstekort/"
+  }
+];
+
+Ask anyone in a small accounting or administration office what makes March, April and May so hard, and the answer is rarely the work itself. It is waiting for it. Bank statements that do not arrive, receipts sent in three different ways, a client who replies to the fourth reminder with half of what was asked. A 2026 survey puts numbers on what most offices already feel.
+
+## What the numbers say
+
+The Exact MKB Barometer 2026 includes a separate report on accountancy. It is vendor data: the survey was commissioned by Exact, a software company, with fieldwork by Markteffect. It covered 195 accountancy and administration firms, surveyed online in the first quarter of 2026, as part of a wider survey of more than 1,700 Dutch SMEs.<Ref n={1} />
+
+Asked what causes peak workload, 52% of firms named chasing missing client information, 50% named late delivery of client data, 31% named data arriving through multiple channels, and another 31% named clients’ willingness to work digitally.<Ref n={1} />
+
+<Bars
+  title="What causes peak workload at accountancy firms"
+  caption="All four of the biggest causes are about clients and their information, not about the accounting itself."
+  source="Exact MKB Barometer 2026, Accountancy. Vendor data: 195 firms, first quarter of 2026."
+  max={60}
+  rows={[
+    { label: "Chasing missing client information", value: 52 },
+    { label: "Client data that arrives late", value: 50 },
+    { label: "Data coming in through several channels", value: 31, tone: "main" },
+    { label: "Clients’ willingness to go digital", value: 31, tone: "main" },
+  ]}
+/>
+
+The same report lists the wider challenges firms face. Keeping up with laws and regulations came first (43%), then meeting clients’ rising expectations for proactive advice (36%), reducing manual administrative work (36%), organising online collaboration with clients (32%), finding experienced financial professionals (29%) and working with many applications from different vendors (27%). A large majority, 68%, agree that automation is a priority, and 71% say there is budget for it.<Ref n={1} />
+
+These figures come from accountancy firms. Law and notary offices chase documents too, for intake, identification and transaction files, but we found no comparable Dutch figures for them.
+
+## Why it matters beyond the busy season
+
+Chasing documents is not just irritating. It blocks the work firms say they want to do more of. In a separate survey of 401 Dutch accountants and financial professionals, also vendor data (Visionplanner, with Markteffect), poor data quality was named as the main barrier to advisory ambitions, by 41%.<Ref n={2} /> You cannot give proactive advice on figures that are incomplete in May.
+
+Neither survey says how many hours a firm loses to chasing. To make it concrete, here is an illustration with assumptions you can replace with your own. Suppose (example, not data) a firm has 200 annual-account clients, a third of them need two extra reminders, and each reminder round costs ten minutes of finding what is missing, writing and logging. That is roughly 22 hours of reminder work in one season, before counting phone calls and rework when documents arrive in the wrong format. Try it with your own numbers.
+
+<ReminderHours />
+
+## Fix the intake before you automate it
+
+Automating a messy process mostly gives you a faster mess. The first steps are not about AI at all.
+
+**One channel.** If documents arrive by email, WhatsApp, a portal and the post, every item has to be found before it can be checked. Choosing one channel, and steering clients to it, removes a whole category of work. This is the “multiple channels” problem from the survey.
+
+**One structured request.** A clear list per client, per period, of exactly what is needed, with deadlines, makes it obvious what is missing.
+
+**Secure links and automatic filing.** Trade press advice from a signing software vendor (labelled as branded content, without figures) recommends running sending, signing and filing in one digital workflow, using secure links that do not require clients to create accounts, and filing signed documents automatically into the client folder.<Ref n={3} /> The advice is sensible whichever tool you use.
+
+<Flow
+  title="Document intake with a person in charge"
+  label="Example workflow"
+  caption="Fix the channel and the checklist first. Then let software draft the chasing, and keep a person in charge of what goes out."
+  cols={3}
+  steps={[
+    { title: "One clear request", text: "A checklist per client and per period." },
+    { title: "One secure link", text: "The client uploads everything in one place." },
+    { title: "Filed and matched", text: "Every document is checked against the list.", who: "ai" },
+    { title: "Reminder drafted", text: "It names exactly what is still missing.", who: "ai" },
+    { title: "Approved or edited", text: "Nothing goes out unread.", who: "person" },
+    { title: "Ready to start", text: "The file is complete." },
+  ]}
+  fork={{
+    question: "Is anything missing after the deadline?",
+    yes: "A reminder is drafted that lists the missing items. A colleague approves it, and the client gets the same secure link.",
+    no: "The file is complete. Someone can start on the actual work.",
+  }}
+/>
+
+## Where AI fits after that
+
+Once intake is structured, AI can take over the tedious parts. Three uses follow naturally, and we present them as our own view rather than findings from the surveys. Software can check incoming documents against the checklist and classify them. It can draft a reminder that names exactly what is still missing, in your firm’s tone. And it can summarise the status across all clients so a manager sees where to call rather than email.
+
+In each case, a person approves what goes to the client. That keeps the client relationship in human hands and catches the cases where a “missing” document was actually sent another way.
+
+Accountancy firms are already the sector most likely to invest in automation to cope with staff shortages.<Ref n={4} /> So the question for most offices is not whether to automate, but which part. Intake and chasing are a strong candidate.
+
+## Practical steps for a small firm
+
+<div className="steps">
+
+1. **Count one season.** For next year’s annual accounts, log every reminder sent and every document that arrived through the “wrong” channel.
+2. **Choose one intake channel** and tell clients clearly, with a short explanation of why it helps them too.
+3. **Turn your request into a checklist per client type**, so “what is missing” is always visible.
+4. **Automate the reminder draft, not the decision.** Software drafts, a staff member approves.
+5. **Review after the season** using the count from step 1.
+
+</div>
+
+<ScanCallout
+  title="Where does your intake lose the most time?"
+  text="The free AI scan follows one client file from the first request to complete, and shows where it waits."
+/>

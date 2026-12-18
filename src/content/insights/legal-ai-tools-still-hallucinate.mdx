@@ -1,0 +1,99 @@
+import { Flow } from "@/components/figures/flow";
+import { ErrorRange } from "@/components/figures/range";
+import { ScanCallout } from "@/components/post/scan-callout";
+
+export const lead =
+  "A peer-reviewed study tested paid legal research tools that promised to avoid made-up answers. They still got it wrong 17% to 33% of the time. Here is what that means for any firm that relies on AI for sources.";
+
+export const sources = [
+  {
+    "name": "Magesh, V., Surani, F., Dahl, M., Suzgun, M., Manning, C. D., and Ho, D. E. (2025). “Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools.” Journal of Empirical Legal Studies, 22(2), 216 to 242. DOI 10.1111/jels.12413",
+    "href": "https://econpapers.repec.org/RePEc:wly:empleg:v:22:y:2025:i:2:p:216-242"
+  },
+  {
+    "name": "Preprint, arXiv:2405.20362",
+    "href": "https://arxiv.org/abs/2405.20362"
+  },
+  {
+    "name": "Accountant.nl, on the NOvA recommendations (13 Nov 2026)",
+    "href": "https://www.accountant.nl/nieuws/2026/11/advocaten-mogen-met-ai-bespaarde-uren-niet-declareren/"
+  },
+  {
+    "name": "Accountant.nl, on the NBA and NOREA Leidraad (5 Jun 2026)",
+    "href": "https://www.accountant.nl/nieuws/2026/6/nba-en-norea-publiceren-nieuwe-leidraad-voor-ai-toepassing/"
+  },
+  {
+    "name": "Buçinca, Malaya and Gajos (2021). “To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making.” arXiv:2102.09692",
+    "href": "https://arxiv.org/abs/2102.09692"
+  }
+];
+
+Many AI tools for professionals promise that they do not make things up, because they “only answer from trusted sources”. A team of researchers tested that promise on the leading legal research tools. Their study is one of the clearest pieces of evidence for why every AI answer that cites a source still needs checking.
+
+## What was tested
+
+The paper, by Magesh, Surani, Dahl, Suzgun, Manning and Ho, was published in the Journal of Empirical Legal Studies in 2025.<Ref n={1} /> The authors describe it as the first preregistered empirical evaluation of AI-driven legal research tools. They built a preregistered set of legal questions and a way of classifying answers that separates hallucinations from accurate responses.<Ref n={2} />
+
+The tools were Lexis+ AI, Westlaw AI-Assisted Research and Ask Practical Law AI: paid, specialist products built on retrieval, meaning the AI looks up documents before answering.
+
+## What they found
+
+The specialist tools did hallucinate less than general-purpose GPT-4. But each of them still hallucinated between 17% and 33% of the time, and the tools differed substantially in how responsive and accurate they were.<Ref n={1} />
+
+Put simply: about one answer in six for two of the tools, and one in three for the third, contained something false or misleading.
+
+The authors call vendor claims that retrieval “eliminates” hallucinations overstated. They also stress that lawyers remain responsible for supervising and verifying AI output.<Ref n={2} />
+
+<ErrorRange />
+
+## Why this matters outside the United States
+
+The tools tested are American legal research products, and the results are a 2024 snapshot that vendors may have improved since. We found no comparable study of AI error rates on Dutch-language tax or legal documents. So the exact numbers do not transfer to your office.
+
+The lesson does. If specialist tools with curated sources produce wrong answers this often, a general chatbot answering a question about Dutch tax or notarial law needs at least as much checking. And the most dangerous errors are the ones that look right: a plausible citation, a confident summary of a ruling, a reference to an article that does not say what the answer claims.
+
+## From “be careful” to a verification step
+
+Most firms already tell staff to check AI output. The study suggests that is not enough on its own, because hallucinations are frequent and convincing. Verification needs to be part of the workflow, with a named person and a record.
+
+That also matches what the Dutch Bar now expects. The NOvA’s 2026 recommendations say the lawyer remains responsible and must check the output.<Ref n={3} /> The NBA and NOREA put validation and human judgement at the base of public trust.<Ref n={4} />
+
+## Design the check so it actually works
+
+How you set up the check matters as much as having one. A 2021 experiment with 199 participants compared different ways of presenting AI suggestions. Showing people the AI’s explanation did not stop them from following wrong suggestions, and may even have made it worse. What did help was “cognitive forcing”: for example, asking people to decide for themselves before they saw the AI’s answer. There was a catch. Participants liked the most effective designs least.<Ref n={5} />
+
+For a firm, that suggests two things. A reviewer who forms a view on the key point first, or who has to confirm each source one by one, is more likely to catch an error than one who reads a polished answer and nods. And staff will push back on the extra step, so explain why it is there.
+
+<Flow
+  title="A check for every answer that cites a source"
+  label="Example workflow"
+  caption="Checking works best as a fixed step with a name on it, not as a general instruction."
+  steps={[
+    { title: "AI drafts an answer with sources", who: "ai" },
+    { title: "A reviewer opens every source", who: "person" },
+    { title: "Sign off with name and date", text: "Kept with the file.", who: "person" },
+    { title: "The answer goes to the client" },
+  ]}
+  fork={{
+    question: "Does the source exist, and does it say this?",
+    yes: "The reviewer signs off with a name and a date. Then it can go to the client.",
+    no: "Correct it or take it out, note the error in the log, and check the rest of the answer again.",
+  }}
+/>
+
+## Practical steps for a small firm
+
+<div className="steps">
+
+1. **Check every citation against the original.** Every case, article and source in an AI answer gets opened before it reaches a client. No exceptions for “trusted” tools.
+2. **Ask vendors for independent test results.** If a vendor says its tool is “hallucination-free”, ask for evidence from someone other than the vendor.
+3. **Make verification a workflow step.** Add a sign-off with a name and date for any AI-assisted output that contains sources or legal positions.
+4. **Keep a short error log.** When staff catch an AI error, note it. After a few months you will know where your tools fail.
+5. **Tell staff why the step exists.** Show them the 17% to 33% range. Friction is easier to accept when people know the reason.
+
+</div>
+
+<ScanCallout
+  title="Where would a check like this fit?"
+  text="The free AI scan looks at two of your workflows and marks the spots where a person has to sign off."
+/>

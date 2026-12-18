@@ -1,0 +1,115 @@
+import { Matrix } from "@/components/figures/matrix";
+import { Flow } from "@/components/figures/flow";
+import { ScanCallout } from "@/components/post/scan-callout";
+
+export const lead =
+  "“Your data stays in the EU” can mean three different things. Here is what Microsoft and Mistral offer, and the two Copilot settings to check before client files go anywhere near an AI tool.";
+
+export const sources = [
+  {
+    "name": "Microsoft On the Issues, progress on European digital commitments (29 April 2026)",
+    "href": "https://blogs.microsoft.com/on-the-issues/2026/04/29/one-year-on-progress-on-our-european-digital-commitments/"
+  },
+  {
+    "name": "Microsoft 365 blog, in-country processing for Copilot (4 November 2025, updated 3 April 2026)",
+    "href": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/"
+  },
+  {
+    "name": "Microsoft Learn, flex routing for Copilot",
+    "href": "https://learn.microsoft.com/en-us/copilot/manage/copilot-flex-routing"
+  },
+  {
+    "name": "Microsoft Learn, Anthropic as a subprocessor for Copilot",
+    "href": "https://learn.microsoft.com/en-us/copilot/microsoft-365/connect-to-ai-subprocessor"
+  },
+  {
+    "name": "Mistral, regional inference, open models and new compute (11 August 2026)",
+    "href": "https://mistral.ai/fr/news/regional-inference-open-models-new-compute/"
+  }
+];
+
+For a firm that holds client files under professional secrecy, the first question about any AI tool is not “how clever is it?” but “where does my data go?”. The answers changed in 2026. This post sorts out what is stored where, what is processed where, and what is still unclear.
+
+## Three questions hiding in one
+
+When a provider says “your data stays in Europe”, it may be answering one of three different questions.
+
+**Where is the data stored?** This is the familiar one. Your mailboxes, SharePoint files and Teams chats sit in a data centre somewhere.
+
+**Where is the AI processing done?** When you type a prompt into Copilot, the prompt and the answer are processed by a language model running on servers. Those servers may be in a different place from where your files are stored.
+
+**Whose law applies to the provider?** This is a legal question about the company, not about the data centre. Ask your provider and your adviser about it directly; we do not try to answer it here.
+
+Keeping these three apart makes vendor statements much easier to read.
+
+<Flow
+  title="The journey of one prompt"
+  label="Microsoft 365 Copilot, simplified"
+  caption="Storage, processing and jurisdiction are three different questions. Suppliers often answer only the first."
+  source="Based on Microsoft’s documentation, December 2026."
+  steps={[
+    { title: "Someone types a question", text: "In Word, Outlook or Teams." },
+    { title: "Your files are searched", text: "Stored inside the EU Data Boundary." },
+    { title: "The model writes an answer", text: "Processed in the EU, with two exceptions your admin controls." },
+    { title: "The answer comes back", text: "A person reads it and decides." },
+  ]}
+  foot="Whose law applies to the supplier is a separate question at every step."
+/>
+
+## What Microsoft says now
+
+Microsoft states that its EU Data Boundary is complete: data of European customers is stored and processed within the EU, and that now includes its AI services for the office.<Ref n={1} /> For a Dutch firm that means the EU, not the Netherlands. Microsoft is bringing processing inside the country itself to a handful of places, such as the UK and the US, but for the EU it stays at the level of the region.<Ref n={2} />
+
+So the short answer is “in the EU”. There are two exceptions, and your administrator controls both.
+
+**Flexible routing.** When it is very busy, Copilot may process a question in the US, Canada or Australia. For eligible organisations that joined after 25 March 2026 this is on by default. An administrator can switch it off.<Ref n={3} />
+
+**Models from another company.** Copilot can also use Claude models from Anthropic. Since 9 December 2026 some of those can run inside the EU, but only if the administrator picks the setting for models hosted in the EU. Organisations that switched Claude on earlier are set to “within and outside the EU”.<Ref n={4} />
+
+Ask your IT partner to check both. It takes a few minutes, and without it you cannot say that everything stays in the EU.
+
+## Sovereign options for those who need more
+
+Microsoft also updated its Sovereign Cloud offering on 24 February 2026. That includes running AI models on infrastructure the customer owns, even fully disconnected from the internet. It also opened a “Sovereignty and Resilience Studio” in Amsterdam.<Ref n={1} /> These options are designed for governments and large organisations; for a small firm they are mainly a signal of where the market is heading.
+
+## A European alternative: Mistral
+
+The French company Mistral is a well-known European supplier of AI models. In August 2026 it announced regional endpoints: customers can choose whether their data is processed in Europe or in the US.<Ref n={5} />
+
+For a small firm, the practical point is that processing in the EU is now something you can choose with more than one supplier. It is a setting you can check, not a promise you have to take on trust.
+
+<Matrix
+  title="“In the EU”, option by option"
+  caption="EU processing is available from more than one supplier. Read what “EU” covers in each case."
+  source="Microsoft and Mistral, checked in December 2026."
+  head={["Option", "Where files are stored", "Where AI processing happens", "Who it suits"]}
+  focus={2}
+  rows={[
+    ["Microsoft 365 Copilot", "EU Data Boundary", "EU, if flexible routing is off and only EU-hosted models are on", "Most Microsoft 365 offices"],
+    ["Microsoft Sovereign Cloud", "Under the customer’s control", "Can run on the customer’s own machines", "Government and large organisations"],
+    ["Mistral, regional endpoint", "Depends on your setup", "Europe or the US, you choose", "Firms that build their own assistant"],
+  ]}
+/>
+
+## What we do not know yet
+
+Which country’s law governs access to data held by a supplier is a legal question that this post does not settle. If it matters for your clients, raise it with your adviser and put the answer in writing with your supplier.
+
+The settings above are also new, and they change. What we describe is the situation in December 2026.
+
+## Practical steps for a small firm
+
+<div className="steps">
+
+1. **Ask your IT partner three separate questions.** Where is our data stored? Is flexible routing for Copilot off? Which outside models are switched on, and are they hosted in the EU?
+2. **Check your Microsoft 365 data location** in the admin centre, or ask your partner for a screenshot.
+3. **Put “EU processing” in writing** for any AI tool that touches client files, including features inside your bookkeeping or practice software.
+4. **Separate the tools by risk.** General drafting without client data can use general tools. Anything with client data should go through a tool where you know the storage and processing location.
+5. **Check again twice a year.** Suppliers add models and settings, and the defaults can change.
+
+</div>
+
+<ScanCallout
+  title="Where does your firm’s data go?"
+  text="The free AI scan includes a plain map of where your data goes when staff use AI."
+/>

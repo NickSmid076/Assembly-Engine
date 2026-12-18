@@ -1,0 +1,110 @@
+import { Bars } from "@/components/figures/bars";
+import { Matrix } from "@/components/figures/matrix";
+import { WhoKeepsTheGain } from "@/components/figures/calculators";
+import { ScanCallout } from "@/components/post/scan-callout";
+
+export const lead =
+  "Accountancy rates are heading for a fifth year of increases, and ICT is the biggest cost after staff. If AI makes the work faster, who gets the benefit? That depends on how you price it.";
+
+export const sources = [
+  {
+    "name": "Accountancy Vanmorgen, ING on accountancy rates (19 August 2025, in Dutch)",
+    "href": "https://www.accountancyvanmorgen.nl/2025/08/19/ing-accountantstarief-opnieuw-4-omhoog-ai-maakt-weg-vrij-voor-adviesrol/"
+  },
+  {
+    "name": "Accountancy Vanmorgen, ING on rising rates and AI (20 August 2026, in Dutch)",
+    "href": "https://www.accountancyvanmorgen.nl/2026/08/20/ing-tarieven-stijgen-maar-ai-zet-verdienmodel-onder-druk/"
+  },
+  {
+    "name": "Accountancy Vanmorgen, “ING verwacht tariefstijging accountantsdiensten van zeker 4,5% door personeelstekorten” (12 Feb 2025)",
+    "href": "https://www.accountancyvanmorgen.nl/2025/02/12/ing-verwacht-tariefstijging-accountantsdiensten-van-zeker-45-door-personeelstekorten/"
+  },
+  {
+    "name": "Microsoft 365 blog, pricing update (4 Dec 2025)",
+    "href": "https://microsoft.com/en-us/microsoft-365/blog/2025/12/04/advancing-microsoft-365-new-capabilities-and-pricing-update"
+  },
+  {
+    "name": "Exact MKB Barometer 2026, Accountancy report (vendor data, PDF in Dutch)",
+    "href": "https://files.exact.com/static/web/pdf/mkb-barometer/2026/Rapport%20MKB%20Barometer%202026%20NL%20-%20Accountancy.pdf"
+  },
+  {
+    "name": "NOvA, Aanbevelingen AI in de advocatuur 2026 (PDF, in Dutch)",
+    "href": "https://www.advocatenorde.nl/sites/default/files/2026-11/Aanbevelingen%20AI%20in%20de%20advocatuur%202026%20DEF.pdf"
+  },
+  {
+    "name": "Humlum and Vestergaard (2025), Large Language Models, Small Labor Market Effects, BFI Working Paper 2025-56 (PDF)",
+    "href": "https://bfi.uchicago.edu/wp-content/uploads/2025/04/BFI_WP_2025-56-3.pdf"
+  }
+];
+
+Small firms are squeezed from two sides. Costs keep rising, mostly because people are scarce and software is no longer cheap. At the same time, clients compare prices, and a growing share of firms try to stand out with lower prices or subscriptions. AI adds a twist: if it makes work faster, who gets the benefit? This post brings together what the sources say, and is honest about what they do not.
+
+## Rates have been rising for years
+
+Accountancy rates rose by 4.2% in 2024<Ref n={1} /> and by 4.8% in 2025, according to ING. For 2026 the bank expects at least another 4%, which would make it the fifth year in a row.<Ref n={2} /> ING links the increases to staff shortages. It also notes that ICT is now the largest cost for accountancy firms after personnel.<Ref n={3} />
+
+<Bars
+  title="Accountancy rates keep rising"
+  caption="2026 would be the fifth year in a row with higher rates."
+  source="ING, via Accountancy Vanmorgen (August 2025 and August 2026)."
+  max={6}
+  rows={[
+    { label: "2024", value: 4.2, tone: "main" },
+    { label: "2025", value: 4.8, tone: "main" },
+    { label: "2026, expected", value: 4, show: "at least 4%", tone: "quiet" },
+  ]}
+/>
+
+## Software costs are part of the squeeze
+
+The ICT point deserves attention. Microsoft raised the price of several Microsoft 365 business plans from 1 July 2026.<Ref n={4} /> And in the Exact MKB Barometer 2026 (vendor data), 27% of accountancy firms said working with many applications from different vendors is a challenge.<Ref n={5} /> Each extra tool brings another licence, another login and another place where data lives.
+
+## Clients and competitors push prices down
+
+In the same barometer, 35% of accountancy firms named lower prices or subscription models as a way to stand out.<Ref n={5} /> Combine that with rising staff and software costs, and the margin on standard work gets thin.
+
+## AI and the hourly rate
+
+This is where AI changes the picture. The Dutch Bar’s 2026 recommendations say that lawyers who charge by the hour may only bill the time they actually spent. A fixed fee may include the cost of AI.<Ref n={6} /> That rule applies to lawyers, but the logic is general. Under an hourly model, a task that AI makes faster earns the firm less. Under a fixed price, the firm and the client can share the gain.
+
+The Danish research on AI at work adds a useful caution. Only about 3% to 7% of the time workers saved with AI showed up in their earnings, and more where employers actively encouraged use.<Ref n={7} /> Saved time does not turn into money by itself. It takes a decision about pricing and about what the freed time is used for.
+
+<Matrix
+  title="Three ways to price, three outcomes"
+  caption="When work gets faster, the pricing model decides who benefits."
+  source="Our own analysis, not from a study."
+  head={["Pricing model", "If AI makes a task faster", "Risk for the firm", "Fits best"]}
+  focus={1}
+  rows={[
+    ["By the hour", "The client pays less, the firm earns less on that task", "Revenue falls as you get better", "Unpredictable, advisory work"],
+    ["Fixed fee per job", "The firm keeps part of the gain, the client knows the price", "Too low a price if the scope is unclear", "Well-defined, repeatable work"],
+    ["Subscription", "The gain is spread over the year, with steadier income", "Work slowly creeps in", "Ongoing bookkeeping and payroll"],
+  ]}
+/>
+
+## A worked example
+
+To make the choice concrete, here is an illustration with invented numbers (example, not data). Suppose a standard annual-accounts job for a small client takes ten hours and is billed hourly. If better intake and AI-assisted drafting cut it to seven hours, the hourly bill drops by 30%. The client is happy; the firm has earned less for a better process. If the firm instead charges a fixed fee set at, say, nine hours’ worth, the client pays less than before and the firm earns more per hour worked. The right numbers depend on your costs and clients. Make the pricing decision together with the efficiency gain, not after it.
+
+<WhoKeepsTheGain />
+
+## What we do not know
+
+The sources do not tell us how many small Dutch firms have already moved to fixed fees, or what happened to their margins. We found no independent figures on hours saved by AI in Dutch accounting or law firms. So treat any vendor claim about “X% higher margins with AI” with care.
+
+## Practical steps for a small firm
+
+<div className="steps">
+
+1. **Know your cost per hour.** Include the full ICT bill, now your second-biggest cost.
+2. **Count your applications.** List every software licence and what it costs. Look for overlap before adding anything new.
+3. **Pick one standard service for a fixed fee.** Choose well-defined, repeatable work where you know the scope.
+4. **Decide pricing before you automate.** If you are making a task faster, set the price model first.
+5. **Lawyers: check your billing against the NOvA recommendations** for any work where AI saves time.
+
+</div>
+
+<ScanCallout
+  title="Which of your services would gain most?"
+  text="The free AI scan looks at one standard service and shows what a better process could mean for the hours in it."
+/>

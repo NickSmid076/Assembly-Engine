@@ -1,0 +1,98 @@
+import { Bars } from "@/components/figures/bars";
+import { Flow } from "@/components/figures/flow";
+import { ScanCallout } from "@/components/post/scan-callout";
+
+export const lead =
+  "A company gave more than 5,000 support agents an AI assistant that had learned from its best people. Newer staff improved by 30%, experienced staff barely changed. That says a lot about onboarding in a small firm.";
+
+export const sources = [
+  {
+    "name": "Brynjolfsson, Li and Raymond (2025), Generative AI at Work, Quarterly Journal of Economics 140(2) (PDF)",
+    "href": "https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf"
+  },
+  {
+    "name": "NBER Working Paper 31161 (2023)",
+    "href": "https://www.nber.org/papers/w31161"
+  },
+  {
+    "name": "Harvard Business School AI Institute, on the version published in Organization Science (2026)",
+    "href": "https://aiinstitute.hbs.edu/back-to-the-beginnings-of-ai-at-work/"
+  },
+  {
+    "name": "Noy and Zhang (2023), summary via Stanford SCALE",
+    "href": "https://scale.stanford.edu/publications/experimental-evidence-productivity-effects-generative-artificial-intelligence"
+  }
+];
+
+Every small firm knows the problem. Your most experienced people carry the know-how: how to phrase a difficult email, which question to ask a client first, where the exceptions are. New staff take months to pick it up, and that is time your seniors spend answering questions instead of doing their own work. A large study from a customer support company offers a useful lens on this, even though it is not about accountants or lawyers.
+
+## What the researchers studied
+
+Economists Brynjolfsson, Li and Raymond studied a customer support company that rolled out a generative AI assistant in stages. The study covered 5,172 support agents and was published in the Quarterly Journal of Economics in 2025.<Ref n={1} /> Because the assistant reached different teams at different times, the researchers could compare agents with and without it over the same period.
+
+One detail is crucial for how we read the result. The assistant was trained on the company’s own conversations from its top-performing agents. It did not give generic advice. It suggested what the firm’s best people would have said.
+
+## What they found
+
+On average, agents with the assistant resolved 15% more issues per hour. Less experienced and less skilled agents improved by 30%. For the most experienced and skilled agents there was little effect on speed, and the quality of their conversations dropped slightly.<Ref n={1} /> Customer sentiment improved, and so did employee retention.<Ref n={2} /> You may also see 14% and 34% quoted: those come from the first version of the paper, from 2023.
+
+The authors suggest the reason: the AI spreads the best practices of top performers to everyone else.<Ref n={2} /> The experts already knew what to say.
+
+<Bars
+  title="Issues solved per hour, with the assistant"
+  caption="The biggest gains went to the newest and least experienced staff."
+  source="Brynjolfsson, Li and Raymond (2025), Quarterly Journal of Economics."
+  max={40}
+  rows={[
+    { label: "Less experienced and less skilled agents", value: 30, show: "+30%" },
+    { label: "All agents, on average", value: 15, show: "+15%", tone: "main" },
+    { label: "Most experienced and skilled agents", value: 0.4, show: "little effect", tone: "quiet" },
+  ]}
+/>
+
+The side effects are worth noting too. Better customer sentiment and better retention are exactly the two things a small firm under staff pressure cares about. New staff who feel competent sooner are, plausibly, less likely to leave in their first year. The study shows the retention effect for support agents; whether it carries over to a junior assistant in an accounting office is something you would have to watch in your own firm.
+
+## The pattern repeats across studies
+
+This is not a one-off. In the large experiment with BCG consultants, those in the bottom half improved by 31% against 11% for the top half.<Ref n={3} /> In an experiment on writing tasks, AI reduced the differences between workers.<Ref n={4} /> Every study we reviewed that split people by skill found the largest gains among newer or weaker performers.
+
+For a small firm, that changes the question. The most valuable use of AI may not be making your best partner faster. It may be making your newest assistant useful sooner.
+
+## What carries over, and what does not
+
+A support desk is not an accountancy practice. Support chats are short, frequent and similar to each other; client files are longer and more varied. The study covers one company. And the assistant’s strength came from being trained on that firm’s own best work, which a generic chatbot does not have.
+
+That last point is the real lesson. Our reading, which the study did not test directly, is that the gain came from capturing the firm’s own know-how and putting it where new staff work. For an office, the equivalent might be an assistant that drafts answers using your own templates, past letters and procedures, with an experienced colleague checking before anything goes out.
+
+<Flow
+  title="How know-how reaches new staff"
+  label="Example setup, not from the study"
+  caption="One way to put a firm’s best practice where new staff work, with a senior check before anything reaches a client."
+  steps={[
+    { title: "Collect your best work", text: "Templates, past letters, procedures and checklists.", who: "person" },
+    { title: "An assistant drafts from it", who: "ai" },
+    { title: "The new colleague adapts the draft", who: "person" },
+    { title: "A senior checks it", text: "Good corrections become new examples.", who: "person" },
+  ]}
+/>
+
+## Measure in concrete units
+
+The study measured something simple and countable: issues resolved per hour. That is a habit worth copying. “AI makes us more productive” is hard to check. “We close 20% more standard client queries per week” or “new assistants handle VAT returns on their own after six weeks instead of ten” is something you can measure before and after.
+
+## Practical steps for a small firm
+
+<div className="steps">
+
+1. **Collect your best examples.** Ask your two most experienced people for their ten best client emails, letters or checklists for a common task.
+2. **Start with client-facing intake.** Email triage and standard client questions are closest to the support setting in the study.
+3. **Give new staff the assistant, with a senior check.** Let them draft with it, and have a senior review before sending.
+4. **Pick one countable unit.** Files closed per week, queries answered per day, or weeks until a new hire works independently. Measure it before you start.
+5. **Feed corrections back.** When a senior improves a draft, add the improved version to the examples.
+
+</div>
+
+<ScanCallout
+  title="Where could your best work help new staff most?"
+  text="The free AI scan looks at the questions that keep landing on the desks of your most experienced people."
+/>

@@ -1,0 +1,107 @@
+import { DateLine } from "@/components/figures/timeline";
+import { Matrix } from "@/components/figures/matrix";
+import { ScanCallout } from "@/components/post/scan-callout";
+
+export const lead =
+  "The EU softened and delayed parts of the AI Act in July 2026. If your office only uses AI tools, two duties still count today. Both are cheap to meet.";
+
+export const sources = [
+  {
+    "name": "Regulation (EU) 2026/1744, the Digital Omnibus on AI (Official Journal, 24 July 2026)",
+    "href": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
+  },
+  {
+    "name": "Regulation (EU) 2024/1689, the AI Act",
+    "href": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+    "name": "White & Case, “EU AI Omnibus enters into force, amending AI Act”",
+    "href": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act"
+  },
+  {
+    "name": "Rijksoverheid, on the draft bill for supervision of the AI Act (20 April 2026, in Dutch)",
+    "href": "https://www.rijksoverheid.nl/actueel/nieuws/2026/04/20/kabinet-zet-stap-met-toezicht-op-europese-ai-regels"
+  }
+];
+
+If you read in the summer of 2026 that the EU had “paused” or “watered down” the AI Act, you read half the story. The changes are real. But the parts of the Act that touch a typical accounting, tax or law office were mostly left in place, and one of them has applied since 2 August 2026. This post sets out what changed, what did not, and what a firm of 5 to 50 people should do about it.
+
+## What the Digital Omnibus on AI is
+
+The “Digital Omnibus on AI” is an amending regulation. It was signed on 8 July 2026, published on 24 July as Regulation (EU) 2026/1744, and entered into force on 27 July.<Ref n={1} />
+
+It is part of a wider package. The other parts, which would change the GDPR, ePrivacy rules, NIS2 and the Data Act, were still proposals when we checked in December 2026. So if you hear that “the GDPR is being simplified”, that is still a proposal.
+
+## Three changes that matter
+
+**The high-risk rules were delayed.** The strictest part of the AI Act covers “high-risk” systems. Stand-alone high-risk uses listed in Annex III, such as AI for recruitment or for assessing the creditworthiness of private individuals, now apply from 2 December 2027. AI built into regulated products (Annex I) follows on 2 August 2028.<Ref n={1} />
+
+**The AI literacy duty was softened.** Article 4 used to say that organisations must ensure a sufficient level of AI literacy among their staff. It now says they must “take measures to support the development of AI literacy” of their staff. The new text adds that you do not have to guarantee a specific level for any individual.<Ref n={1} />
+
+**Two new prohibitions were added.** AI-generated child sexual abuse material and non-consensual intimate images (“nudifier” apps) have been banned outright since 2 December 2026.<Ref n={1} /> These will not affect an office, but they show the Act was tightened in places as well as loosened.
+
+<DateLine
+  title="When each part of the AI Act applies"
+  caption="The AI Act after the July 2026 amendment. The duties most offices face are already in force."
+  source="Regulation (EU) 2024/1689, as amended by Regulation (EU) 2026/1744."
+  points={[
+    { date: "2 February 2025", text: "The first bans and AI literacy (Article 4)", state: "past" },
+    { date: "2 August 2025", text: "Rules for general-purpose AI models", state: "past" },
+    { date: "27 July 2026", text: "The Digital Omnibus enters into force", state: "past" },
+    { date: "2 August 2026", text: "Transparency duties apply (Article 50)", state: "key" },
+    { date: "2 December 2026", text: "New bans apply, and older AI systems must mark what they generate", state: "past" },
+    { date: "2 December 2027", text: "High-risk rules for uses such as recruitment and credit scoring (Annex III)" },
+    { date: "2 August 2028", text: "High-risk rules for AI inside regulated products (Annex I)" },
+  ]}
+/>
+
+## What did not change
+
+The transparency duties in Article 50 were not delayed. They have applied since 2 August 2026.<Ref n={2} /> In short: people must be told when they are dealing with an AI system such as a chatbot, and certain AI-generated content must be labelled. We cover these rules in [a separate post](/insights/ai-transparency-rules-chatbots-and-labels).
+
+According to the law firm White & Case, the extended relief for smaller companies (simpler technical documentation, lighter quality management, lower penalties, priority access to regulatory sandboxes) mostly helps companies that build AI systems, not offices that use them.<Ref n={3} />
+
+## Where a typical office sits
+
+Most accounting, tax, legal and notary offices are “deployers” under the AI Act. You use AI tools that someone else built: Microsoft Copilot, ChatGPT, an AI feature inside your bookkeeping or practice software. For a deployer, two duties carry most of the weight today: AI literacy (Article 4) and transparency (Article 50).
+
+Most office uses are not high-risk. Drafting a client letter, summarising a file or classifying incoming email does not appear in Annex III. Two uses deserve a second look, though. If you use AI to screen job applicants, or to assess whether a private individual is creditworthy, you may be in Annex III territory.<Ref n={2} /> The delay gives you until 2 December 2027 to work that out.
+
+<Matrix
+  title="What moved, and what stayed"
+  caption="What the Digital Omnibus on AI changed, and what it left in place."
+  head={["Part of the rules", "What happened", "Does it touch an office?"]}
+  focus={2}
+  rows={[
+    ["Transparency (Article 50)", "Not delayed. Applies since 2 August 2026.", "Yes, if clients or the public see AI output"],
+    ["AI literacy (Article 4)", "Softened, but still a duty", "Yes, if your staff use AI"],
+    ["High-risk uses (Annex III)", "Delayed to 2 December 2027", "Only for uses such as recruitment or credit scoring"],
+    ["High-risk products (Annex I)", "Delayed to 2 August 2028", "Rarely"],
+    ["New bans", "Added, from 2 December 2026", "No"],
+  ]}
+/>
+
+## What “take measures” looks like in a small firm
+
+The softer wording of Article 4 does not mean “do nothing”. White & Case advise deployers to keep records of the AI literacy measures they take for staff, to review their inventory of AI tools against the new prohibitions, and to put the Article 50 duties first.<Ref n={3} />
+
+For an office of 5 to 50 people, that translates into three short documents rather than a compliance programme. A one-page AI policy that says which tools are allowed and what may not go into them. A tool register: a simple list of every AI tool or AI feature in use, who uses it and for what. And a training log: the date, the topic and who attended. Together they show that you took measures, which is what the law now asks.
+
+One thing is still open in the Netherlands: who supervises. In April 2026 the cabinet published a draft bill that gives the task to existing sector regulators, with the Autoriteit Persoonsgegevens and the RDI coordinating.<Ref n={4} /> We found no sign that it had been adopted by December 2026.
+
+## Practical steps for a small firm
+
+<div className="steps">
+
+1. **List your AI tools this month.** Include features inside software you already pay for, not only standalone chatbots. Note who uses each tool and for what.
+2. **Write a one-page AI policy.** Which tools are approved, which data may never go in, and who to ask when in doubt.
+3. **Hold one short training session and log it.** Date, topic, attendees. Repeat when tools change.
+4. **Check two uses against the high-risk list.** Do you use AI in recruitment, or to assess the creditworthiness of private individuals? If yes, note it and plan a review before 2 December 2027.
+5. **Do the Article 50 check now.** If you have a chatbot on your website or publish AI-generated content, read [our post on the transparency rules](/insights/ai-transparency-rules-chatbots-and-labels).
+
+</div>
+
+<ScanCallout
+  title="Want a second pair of eyes on your tool list?"
+  text="The free AI scan looks at which AI tools your office uses and what is missing around them. You get the result in writing."
+/>

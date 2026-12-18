@@ -1,0 +1,107 @@
+import { Bars } from "@/components/figures/bars";
+import { ScanCallout } from "@/components/post/scan-callout";
+
+export const lead =
+  "Experiments show people finishing tasks 25% to 40% faster with AI. In a survey of 25,000 Danish workers, chatbot users said they saved 2.8% of their hours. Both are true, and the gap explains a lot.";
+
+export const sources = [
+  {
+    "name": "Humlum and Vestergaard (2025), Large Language Models, Small Labor Market Effects, BFI Working Paper 2025-56 (PDF)",
+    "href": "https://bfi.uchicago.edu/wp-content/uploads/2025/04/BFI_WP_2025-56-3.pdf"
+  },
+  {
+    "name": "Humlum and Vestergaard (March 2026 revision), Still Waters, Rapid Currents (PDF)",
+    "href": "https://www.rfberlin.com/wp-content/uploads/2026/03/26078.pdf"
+  },
+  {
+    "name": "Noy, S., and Zhang, W. (2023). Science. Summary via Stanford SCALE",
+    "href": "https://scale.stanford.edu/publications/experimental-evidence-productivity-effects-generative-artificial-intelligence"
+  },
+  {
+    "name": "Dell’Acqua et al. (2023), Navigating the Jagged Technological Frontier, HBS Working Paper 24-013",
+    "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321"
+  }
+];
+
+If you have tried AI in your office and wondered why the time savings feel smaller than the articles promised, you are not imagining it. A large study of real workplaces in Denmark found exactly that.
+
+## The study
+
+Economists Humlum and Vestergaard ran two Danish surveys in late 2023 and 2024. Each had about 25,000 valid responses from about 7,000 workplaces, and they linked the answers to official employer and employee records. They covered 11 occupations, including accountants, legal professionals, office clerks, financial advisers, HR professionals and customer support specialists.<Ref n={1} /> The figures below come from that 2025 version. A revision from March 2026, “Still Waters, Rapid Currents”, tells the same story with slightly different numbers: about 3% of hours saved, and 85% of people moving that time to other tasks.<Ref n={2} />
+
+## The headline number: 2.8%
+
+Workers who used AI chatbots reported saving, on average, 2.8% of their work hours.<Ref n={1} /> For someone working 40 hours a week, that is a little over an hour.
+
+The authors also looked for effects on earnings and hours worked, and found what they call “precise zeros”. Their 2025 estimates rule out effects larger than 1% overall, and changes larger than 2% two years after ChatGPT’s launch. Only about 3% to 7% of the time saved showed up in earnings.<Ref n={1} />
+
+## Why the lab and the office disagree
+
+Controlled experiments tell a different story. In an experiment on writing tasks, people with ChatGPT finished 40% faster.<Ref n={3} /> Consultants using GPT-4 on realistic tasks finished 25.1% faster.<Ref n={4} />
+
+These numbers measure different things, so they should not be compared as if they were the same. The experiments measure the speed of one bounded task. The Danish study measures the share of a whole working week. Our reading of the gap is simple: most of a professional’s week is not a self-contained writing task, and most AI use in 2023 and 2024 was individual chatbot use, not redesigned workflows.
+
+<Bars
+  title="One task in the lab, one week at the office"
+  caption="Big gains on single tasks shrink when you look at the whole working week."
+  source="Noy and Zhang (2023); Dell’Acqua et al. (2023); Humlum and Vestergaard (2025)."
+  max={50}
+  note="These are different measures: the first two are speed on one task, the last is a share of all working hours."
+  rows={[
+    { label: "Writing experiment: less time per task", value: 40, tone: "quiet" },
+    { label: "Consulting experiment: faster on tasks", value: 25.1, show: "25%", tone: "quiet" },
+    { label: "Danish chatbot users: share of all work hours saved", value: 2.8 },
+  ]}
+/>
+
+## Where the saved time went
+
+The study also asked what people did with the time they saved. About 80% moved it to other work tasks. Fewer than 10% used it for breaks or leisure. And 17% said AI had created new work for them.<Ref n={1} /> Think of checking what AI wrote, and of fitting AI into the work.
+
+In other words, time saved by AI does not sit in a bank. Without a plan, it disappears into the next task in the inbox.
+
+<Bars
+  title="Where the saved time went"
+  caption="Most saved time went straight into other work. Some people got new work because of AI."
+  source="Humlum and Vestergaard (2025). People could give more than one answer, so this does not add up to 100%."
+  rows={[
+    { label: "Moved to other work tasks", value: 80, show: "80%" },
+    { label: "Breaks or leisure", value: 10, show: "under 10%", tone: "quiet" },
+    { label: "Said AI created new work for them", value: 17, tone: "warn" },
+  ]}
+/>
+
+## Encouragement made a difference
+
+About 43% of workers said their employer encouraged them to use chatbots, 21% were allowed to, and about 6% were prohibited. Where employers actively encouraged use, more of the gains passed through to earnings.<Ref n={1} /> The study does not prove why, but a reasonable reading is that a clear policy and explicit permission help people use AI more purposefully.
+
+## Limits
+
+The time savings are self-reported. The data cover chatbots from 2023 and 2024, not today’s agents that can complete tasks across systems. And the study covers one country. Press coverage turned it into “AI saves no time”; that is not what the paper says, so cite the paper itself.
+
+## What this means for your firm
+
+**Expect modest gains from simply handing out a chatbot.** About 3% of hours is a realistic starting point. Bigger gains need redesigned workflows around specific tasks.
+
+**Decide in advance where saved time goes.** More client advice, fewer overtime hours in busy season, faster turnaround. If you do not decide, the 80% finding suggests it will vanish into other work.
+
+**Budget for the new work AI creates.** Checking output, setting up tools and keeping them working takes time. Plan it rather than discover it.
+
+**Be explicit about permission.** A short AI policy that says “yes, use these tools for these tasks” is likely to get more value than silence.
+
+## Practical steps for a small firm
+
+<div className="steps">
+
+1. **Pick three specific tasks** and measure how long they take now, before you change anything.
+2. **Redesign one workflow around AI**, rather than just giving everyone access to a chatbot.
+3. **Write down where saved time should go**, for example “two extra advisory calls per week” or “no Saturday work in May”.
+4. **Add oversight time to your plan.** Someone needs to check, maintain and improve the setup.
+5. **Re-measure after two months** on the same three tasks.
+
+</div>
+
+<ScanCallout
+  title="Which tasks would save real hours?"
+  text="The free AI scan starts there. We take two tasks from your week and estimate what is worth changing."
+/>

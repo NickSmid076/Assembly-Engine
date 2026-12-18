@@ -1,0 +1,108 @@
+import { Matrix } from "@/components/figures/matrix";
+import { ScanCallout } from "@/components/post/scan-callout";
+
+export const lead =
+  "Microsoft raised the price of several business plans in July 2026, and added free AI features to all of them. There is also a paid Copilot for small firms. Here is how to decide what you actually need.";
+
+export const sources = [
+  {
+    "name": "Microsoft, 2026 packaging and pricing updates for Microsoft 365",
+    "href": "https://www.microsoft.com/licensing/news/2026-M365-Packaging-Pricing-Updates"
+  },
+  {
+    "name": "Microsoft 365 blog, new capabilities and pricing update (4 December 2025)",
+    "href": "https://microsoft.com/en-us/microsoft-365/blog/2025/12/04/advancing-microsoft-365-new-capabilities-and-pricing-update"
+  },
+  {
+    "name": "Microsoft Learn, overview of Copilot Chat",
+    "href": "https://learn.microsoft.com/en-us/copilot/overview"
+  },
+  {
+    "name": "Microsoft Partner Center, announcements for July 2026",
+    "href": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-july"
+  },
+  {
+    "name": "Microsoft Netherlands, Copilot prices (in Dutch)",
+    "href": "https://www.microsoft.com/nl-nl/microsoft-365-copilot/pricing-new"
+  },
+  {
+    "name": "Humlum and Vestergaard (2025), BFI Working Paper 2025-56 (PDF)",
+    "href": "https://bfi.uchicago.edu/wp-content/uploads/2025/04/BFI_WP_2025-56-3.pdf"
+  }
+];
+
+Most firms in our audience run on Microsoft 365. So two changes from 2026 land directly on the monthly bill: higher prices for several plans, and a paid Copilot aimed at small businesses. Look at what you already pay for before you buy more.
+
+## What changed on 1 July 2026
+
+From 1 July 2026 Business Basic went from $6 to $7 per person per month, and Business Standard from $12.50 to $14. Business Premium stayed at $22.<Ref n={1} /> These are US prices for the versions with Teams. If your contract was already running, you keep the old rate until it renews.
+
+You may have read about increases of 33%. That figure belongs to a plan for shop floor and field staff, not to the plans most offices use.
+
+## What you got for it
+
+Alongside the price change, Microsoft added features to the plans. Copilot Chat can now work with your inbox and calendar, admins get more control over it, and Business Basic and Standard gained a check on unsafe links.<Ref n={2} /> Some of the newer features differ per organisation, so ask your IT partner what is switched on for you.
+
+In plain terms: your staff probably have more AI inside Outlook and Word than they did a year ago, included in the licence you already pay for. There is a limit. Copilot Chat answers from the web and from what you open or upload. It does not search your firm’s files.<Ref n={3} />
+
+## The paid tier: Microsoft 365 Copilot Business
+
+For organisations with up to 300 people, Microsoft sells Microsoft 365 Copilot Business. The regular price is $21 per person per month with an annual commitment, or €18.20 in the Netherlands. There are also versions of Business Standard and Business Premium with Copilot included.<Ref n={4} /><Ref n={5} />
+
+Those combined plans are worth a look. Business Standard with Copilot costs only a little more than Copilot Business on its own.
+
+<Matrix
+  title="What Copilot costs a small firm"
+  caption="If you already pay for Business Standard or Premium, compare the plan that includes Copilot with the separate licence."
+  source="Microsoft, December 2026. Regular prices per person per month, paid per year, without VAT. Temporary discounts are left out. Check the current price before you decide."
+  head={["Product", "US price", "Dutch price", "Good to know"]}
+  focus={2}
+  rows={[
+    ["Copilot Business, on its own", "$21", "€18.20", "Comes on top of a Microsoft 365 plan, up to 300 people"],
+    ["Business Standard with Copilot", "$23.50", "€20.36", "One plan instead of two licences"],
+    ["Business Premium with Copilot", "$32", "€27.73", "One plan instead of two licences"],
+  ]}
+/>
+
+## Three options, three different questions
+
+When a partner asks “should we buy Copilot?”, there are really three options on the table, and each answers a different question.
+
+**Copilot Chat, already included.** Good for general drafting and questions, and now aware of your inbox and calendar. The question to ask: are people actually using it, and do they know what they may put into it?
+
+**Copilot Business, paid per user.** Works across your Microsoft 365 content. The question to ask: which people would use it daily, on which tasks, and how will you measure whether it saves time? Paying for every seat because “everyone should have AI” is the expensive way to find out.
+
+**A private assistant built for one job.** Some firms need an assistant that answers from a defined set of documents (for example the firm’s own procedures or one client’s file) with strict access rules, or that does one task end to end. The question to ask: is there a specific, repeated task where a general assistant falls short?
+
+<Matrix
+  title="Three options, three different questions"
+  caption="Three ways to get AI into a Microsoft 365 office. The last column describes a typical setup, not a specific product."
+  head={["Question", "Copilot Chat", "Copilot Business", "A private assistant for one task"]}
+  rows={[
+    ["Cost", "In your licence", "Per person, per month", "Per project"],
+    ["Knows your firm’s documents", "Only what you open or upload", "Yes, across Microsoft 365", "Yes, a set you choose"],
+    ["Best for", "General drafting and questions", "People who write and search all day", "One task that keeps coming back"],
+    ["Ask yourself", "Are people using it, and do they know the rules?", "Who would use it daily, and for what?", "Where does a general assistant fall short?"],
+  ]}
+/>
+
+## Do the maths per person, not per firm
+
+A simple rule helps. Estimate, per role, how many hours a month AI could plausibly save, and compare that with the licence cost for that role. Research on real workplaces suggests you should be modest: Danish workers who used AI chatbots reported saving 2.8% of their work hours on average.<Ref n={6} /> Larger gains came in experiments on specific, well-defined tasks. So the licence is easier to justify for people whose week is full of drafting, summarising and email than for people whose work is mostly judgement and client meetings.
+
+## Practical steps for a small firm
+
+<div className="steps">
+
+1. **Check your first invoice after renewal.** Existing customers keep their old rate until the contract renews.
+2. **Find out what Copilot Chat already does in your tenant.** Ask your IT partner whether the inbox-aware features and the Word, Excel and PowerPoint agents are switched on, and set the admin controls.
+3. **Pilot paid Copilot with two or three people, not the whole firm.** Pick people with heavy drafting and email loads. Measure for a month.
+4. **Look past the discount.** Promotions on Copilot Business have covered the first year only, with an annual commitment. Calculate with the regular price.
+5. **Write down the one task where general AI falls short.** That is where a purpose-built assistant may be worth discussing.
+
+</div>
+
+<ScanCallout
+  title="Which of the three options fits your firm?"
+  text="The free AI scan starts with what you already pay for, and tells you honestly if that is enough."
+/>

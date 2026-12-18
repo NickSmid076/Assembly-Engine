@@ -1,0 +1,104 @@
+import { Bars } from "@/components/figures/bars";
+import { Frontier } from "@/components/figures/frontier";
+import { ScanCallout } from "@/components/post/scan-callout";
+
+export const lead =
+  "In an experiment with 758 consultants, AI made people faster and better on most tasks, and worse on one that looked just like them. That gap is the most useful idea in AI research for a small firm.";
+
+export const sources = [
+  {
+    "name": "Harvard Business School AI Institute, on the version published in Organization Science (2026)",
+    "href": "https://aiinstitute.hbs.edu/back-to-the-beginnings-of-ai-at-work/"
+  },
+  {
+    "name": "Dell’Acqua et al. (2023), Navigating the Jagged Technological Frontier, HBS Working Paper 24-013",
+    "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321"
+  },
+  {
+    "name": "The full 2023 working paper (PDF)",
+    "href": "https://mitsloan.mit.edu/sites/default/files/2023-10/SSRN-id4573321.pdf"
+  }
+];
+
+If you only read one piece of research about AI at work, make it this one. In 2023 a group of researchers working with Boston Consulting Group ran a preregistered randomised experiment with 758 BCG consultants, first published as a working paper and in 2026 in the journal Organization Science.<Ref n={1} /> The results showed large gains, and a trap that every professional firm should know about.<Ref n={2} />
+
+## What the researchers did
+
+The consultants, about 7% of BCG’s individual-contributor consultants, were randomly put into one of three groups: no AI, GPT-4, or GPT-4 plus a short overview of prompt engineering.<Ref n={2} /> The model was GPT-4 as it was at the end of April 2023, with default settings.<Ref n={3} />
+
+They then did two kinds of work. One set was 18 realistic consulting tasks that the researchers expected AI to handle well. The other was a business problem deliberately designed so that GPT-4 would get it wrong, although it looked like the same kind of work.
+
+## Inside the frontier: faster and better
+
+On the 18 tasks inside what the authors call the “frontier” of AI capability, consultants with AI completed 12.2% more tasks and worked about 25% faster.<Ref n={2} /> Their work was also rated about 32% higher in quality.<Ref n={1} /> If you have seen 40% quoted for quality, that comes from the 2023 version.
+
+The gains were not equal. Consultants in the bottom half on a baseline assessment improved by 31%. Those in the top half improved by 11%.<Ref n={1} />
+
+<Bars
+  title="The weakest starters gained the most"
+  caption="On tasks AI handled well, it narrowed the gap between weaker and stronger consultants."
+  source="Organization Science (2026), as reported by Harvard Business School."
+  max={40}
+  rows={[
+    { label: "Bottom half at the start", value: 31, show: "+31%" },
+    { label: "Top half at the start", value: 11, show: "+11%", tone: "main" },
+  ]}
+/>
+
+## Outside the frontier: confidently wrong
+
+On the task built to sit outside the frontier, the picture flipped. About 84.5% of the consultants without AI got the right answer. With AI, only 70% (GPT-4 only) and 60% (GPT-4 plus prompt overview) did. On average, AI users were 19 percentage points less likely to be correct. Yet their recommendations were still rated as better written.<Ref n={3} />
+
+Two details matter here. First, the wrong answers looked better. A reviewer reading for polish would have preferred them. Second, the prompt-engineering overview did not protect anyone. The group that received it did worst.
+
+<Bars
+  title="Outside the frontier: how many got it right"
+  caption="The task looked familiar but was beyond the AI. People who used it were wrong more often, and wrote it up more convincingly."
+  source="Dell’Acqua et al. (2023), HBS Working Paper 24-013."
+  rows={[
+    { label: "Without AI", value: 84.5, show: "about 84.5%", tone: "main" },
+    { label: "With GPT-4", value: 70, tone: "warn" },
+    { label: "With GPT-4 and a lesson in prompting", value: 60, tone: "warn" },
+  ]}
+/>
+
+## What “jagged” means for your office
+
+The authors call the frontier “jagged” because AI’s ability does not follow how hard a task looks to us. Two tasks that feel similar can sit on opposite sides of the line. That is the practical lesson: you cannot judge in advance, from difficulty alone, where AI will help.
+
+The paper also describes two working styles it observed, and calls them preliminary. “Centaurs” divide the work, giving AI some subtasks and keeping others. “Cyborgs” weave AI through their work at the level of each small step.<Ref n={3} /> Either can work, as long as someone knows which parts of the job sit outside the frontier.
+
+## Limits worth knowing
+
+The authors are open about the study’s limits. The participants work at an elite consulting firm. The tasks used a fictional company. GPT-4, used as one of the graders, was lenient. And the data cannot tell whether people who pasted AI output were giving up their judgement or had simply prompted well.<Ref n={3} /> The model is also now old. Newer models move the frontier, but they do not remove it, and the lesson about hidden failure points applies to any model.
+
+## Translating it to a 5 to 50 person firm
+
+We draw four rules from this study for an accounting, tax or law office.
+
+**Map your tasks before rolling out AI.** Drafting client emails, summarising documents and writing first-draft memos are likely inside the frontier. Novel tax positions and judgement on ambiguous facts may well be outside it. Treat the second group as “AI can assist, a professional decides”.
+
+**“Looks better” is not “is correct”.** Reviewers should check conclusions and sources, not tone and layout. A fluent memo is not evidence of a right answer.
+
+**One prompt training is not enough.** Training should show staff where AI fails in your own work, using your own examples, not only how to write better prompts.
+
+**Use AI to bring juniors up to speed, with senior review.** The gain for the bottom half suggests AI can shorten the learning curve for new assistants. The outside-the-frontier result says a senior still needs to check the work.
+
+<Frontier />
+
+## Practical steps for a small firm
+
+<div className="steps">
+
+1. **List ten tasks your team does every week.** Mark each as “likely inside”, “unsure” or “likely outside” the frontier.
+2. **Test the “unsure” ones on past files.** Run them through AI where you already know the right answer, and see where it fails.
+3. **Change your review checklist.** Ask “Is the conclusion right and sourced?” before “Does it read well?”.
+4. **Run a training session on failures, not prompts.** Show staff three real cases where AI got your kind of work wrong.
+5. **Pair juniors with AI and a reviewer.** Let them use AI on inside-the-frontier tasks, with a senior signing off.
+
+</div>
+
+<ScanCallout
+  title="Want help drawing your own line?"
+  text="The free AI scan takes two tasks from your week and tells you on which side they fall, and why."
+/>
