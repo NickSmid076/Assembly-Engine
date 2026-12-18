@@ -1,30 +1,17 @@
-# Assembly Engine website (v1, front end only)
+# Assembly Engine website
 
-## Run it locally
+Next.js 16 (App Router), React 19, Tailwind 4, MDX.
 
 ```bash
-npm install
-npm run dev
+npm run dev     # http://localhost:3000
+npm run build
+npx next start -p 3411 && node tests/check-pages.mjs && node tests/check-forms.mjs && node tests/check-motion.mjs && node tests/check-consent.mjs && node tests/check-nav.mjs && node tests/check-articles.mjs
 ```
 
-Open http://localhost:3000.
-
-## Structure
-
-- `app/page.tsx` puts the homepage sections in order.
-- `components/` holds one file per section (Header, Hero + HeroEngine, DemoVideo, HowWeWork, WhoWeAre, Services, HoursBand, Advantages, Blog, Footer).
-- `lib/motion.tsx` holds the scroll animations (Reveal, Stagger, SplitHeading); `components/SmoothScroll.tsx` adds Lenis smooth scrolling.
-- `public/video/` holds the demo video shown under the hero.
-- `components/Simulation.tsx` and `components/Newsletter.tsx` are no longer used (replaced by the video and the newsletter row in Blog) and can be deleted.
-- `lib/content.ts` holds all copy (services, steps, advantages, blog placeholders), so a Dutch version can come later.
-- `public/embeds/` holds the animated artifacts built earlier (five service cards, "Hours back" band, service line animation).
-  They load through `components/Embed.tsx` in iframes. `?part=wide|sq1|sq2|bare|band` picks which piece of the artifact shows.
-  Next step in Claude Code: port these to native React components.
-
-## Still to do before launch
-
-- The blog posts are placeholders.
-- The newsletter form is not connected to a mailing tool yet.
-- The "Book a free audit" buttons point to the footer contact for now.
-- The logo is rendered as text. Swap it for the SVG from Marketing/Brand/Logo/exports.
-- All example data (Van Dijk Accountancy, De Vries, names, amounts) is fictional and labelled as an example.
+- Copy `.env.example` to `.env.local` for the forms. Without keys they show an error with the email address.
+- Contact details, KVK and BTW: `src/lib/site.ts`. Pages still to be written are listed there too.
+- Google Analytics and the cookie banner: `src/components/site/cookie-consent.tsx`, ID in `src/lib/site.ts`. It only counts visits on the live domain.
+- Articles: add `src/content/insights/<slug>.mdx`, then set `slug` in `src/lib/articles.ts`.
+- `src/lib/use-stage.ts` is the clock behind every animated demo.
+- `src/lib/polder.ts` builds the 3D homepage landscape with three.js (models in `polder-models.ts`, no image or model files). `polder.worker.ts` renders it off the main thread; `ui/polder.tsx` puts it on screen. Machines without a graphics chip get `public/polder-*.webp`, screenshots of the same scene: retake them when the scene changes. `land`, `millAt` and `millFar` set the composition per section.
+- Scroll motion is plain CSS in `globals.css` (`animation-timeline`), without a library. `shared/assembly-story.tsx` is the pinned paper scene, `ui/pin.tsx` holds a section while its steps scroll by, `ui/kinetic.tsx` builds headlines word by word.

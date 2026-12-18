@@ -1,0 +1,89 @@
+import { Shares } from "@/components/figures/bars";
+import { DataRule } from "@/components/figures/data-rule";
+import { ScanCallout } from "@/components/post/scan-callout";
+
+export const lead =
+  "The Dutch data protection authority has received dozens of reports of data leaks caused by AI chatbots. Banning ChatGPT rarely works. A clear rule on what may go in, and a safe alternative, usually does.";
+
+export const sources = [
+  {
+    "name": "Accountant.nl, “AP slaat alarm over datalekken door AI” (30 Dec 2025)",
+    "href": "https://www.accountant.nl/nieuws/2025/12/ap-slaat-alarm-over-datalekken-door-ai/"
+  },
+  {
+    "name": "Dutch IT Channel, “Toezichthouder waarschuwt voor risico’s bij gebruik AI-chatbots op werkvloer” (31 Dec 2025)",
+    "href": "https://www.dutchitchannel.nl/news/721439/toezichthouder-waarschuwt-voor-risicos-bij-gebruik-ai-chatbots-op-werkvloer"
+  },
+  {
+    "name": "Accountant.nl, on the AP’s AI and algorithms risk report (8 Dec 2026)",
+    "href": "https://www.accountant.nl/nieuws/2026/12/ap-waarschuwt-voor-groeiende-maatschappelijke-ongelijkheid-door-ai/"
+  },
+  {
+    "name": "Dutch IT Channel, Exact MKB Barometer 2026 (7 Aug 2026, vendor data)",
+    "href": "https://www.dutchitchannel.nl/news/757009/gebruik-van-ai-onder-nederlandse-mkb-ondernemers-meer-dan-verdubbeld"
+  },
+  {
+    "name": "Exact MKB Barometer 2026, Accountancy report (vendor data, PDF in Dutch)",
+    "href": "https://files.exact.com/static/web/pdf/mkb-barometer/2026/Rapport%20MKB%20Barometer%202026%20NL%20-%20Accountancy.pdf"
+  }
+];
+
+Somewhere in most offices, someone has pasted a client’s figures, a contract clause or an email thread into a free AI chatbot to get a quick summary. Usually with good intentions, often without thinking about where the text goes. The Dutch data protection authority, the Autoriteit Persoonsgegevens (AP), has been warning about exactly this, and the warnings got more urgent in 2025.
+
+## What the regulator says
+
+The AP has received “dozens” of reports of data leaks caused by AI chatbots, and more in 2025 than in 2024. The news reports give no exact number. It named the free versions of ChatGPT, Claude and Gemini as the main risk, because what users type in may be stored and used to train the models.<Ref n={1} /><Ref n={2} />
+
+The AP’s advice is straightforward: record explicitly which data may and may not be entered into AI systems. It also points out that the AI Act requires AI literacy through training and guidelines.<Ref n={1} />
+
+In December 2026 the AP went further in a broader report, noting that AI is often hidden inside vendor software and used by employees without their employer’s knowledge.<Ref n={3} />
+
+## What it looks like in practice
+
+The best-documented Dutch case comes from a municipality, not a firm, but the pattern is the same. In Eindhoven, a 30-day sample from 23 September to 23 October 2025 found staff uploading CVs, youth-care files and internal reports to public chatbots. The full scope could not be established. The municipality blocked public AI sites and asked OpenAI to delete the files.<Ref n={2} />
+
+“Shadow AI” is the use of AI tools that nobody approved. It even happens when the organisation already pays for a secure one, such as Copilot. As privacy lawyer Stephan Mulders put it: “Werkgevers kunnen hun medewerkers niet continu monitoren” (employers cannot monitor their staff all the time).<Ref n={1} />
+
+For a professional firm the stakes are specific. Client files are covered by professional secrecy and by the AVG, and a client who learns that their figures or their dispute ended up in a public chatbot will not care that it was well meant. A large municipality has an IT department that can sample traffic. A firm of 15 people usually does not. Our reading is that small firms likely carry the same exposure with less ability to see it.
+
+## Why staff do it
+
+People do not use free chatbots to cause trouble. They use them because they are fast, and because there is no clear alternative or rule. The numbers on business owners show the same tension from the other side. In the Exact MKB Barometer 2026 (vendor data), 70% of SME owners said they use AI, and 48% said they find it uncomfortable to let employees put business data into AI.<Ref n={4} />
+
+Use is uneven inside accountancy too. In the accountancy part of the same barometer, 17% of firms use AI daily, 12% weekly, 31% monthly, 13% a few times a year and 27% never.<Ref n={5} /> Even in a firm that “never” uses AI officially, individual staff may well be using it.
+
+<Shares
+  title="How often accountancy firms say they use AI"
+  caption="More than a quarter of firms say they never use AI. Their staff may tell a different story."
+  source="Exact MKB Barometer 2026, Accountancy. Vendor data, 195 firms."
+  parts={[
+    { label: "Daily", value: 17 },
+    { label: "Weekly", value: 12 },
+    { label: "Monthly", value: 31 },
+    { label: "A few times a year", value: 13 },
+    { label: "Never", value: 27 },
+  ]}
+/>
+
+## Why a ban alone does not work
+
+Blocking AI sites can be part of the answer, as Eindhoven showed. On its own, it tends to push use onto personal phones, where you see even less. A clear rule that people understand, combined with an approved tool that is just as easy to use, removes the reason to go around the rules.
+
+<DataRule />
+
+## Practical steps for a small firm
+
+<div className="steps">
+
+1. **Ask, without blame.** Run a short anonymous poll: which AI tools do you use, for what, and with what kind of data? You cannot set a rule for use you do not know about.
+2. **Write the one-page data rule.** Use a green, amber and red split like the example above, and name the approved tools.
+3. **Provide a safe alternative.** If staff need AI for summaries and drafts, give them a tool where you know where the data is stored and processed, and where input is not used for training.
+4. **Train and log it.** A one-hour session on the rule and the reasons behind it. This also counts towards the AI Act literacy duty.
+5. **Follow your professional body’s guidance.** The NBA and NOvA have both published AI guidance.<Ref n={1} />
+
+</div>
+
+<ScanCallout
+  title="How is AI already being used in your office?"
+  text="The free AI scan starts with exactly that question, without blame. You get an honest picture in writing."
+/>

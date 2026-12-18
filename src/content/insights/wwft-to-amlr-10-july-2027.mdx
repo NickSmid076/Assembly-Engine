@@ -1,0 +1,116 @@
+import { DateLine } from "@/components/figures/timeline";
+import { Matrix } from "@/components/figures/matrix";
+import { ScanCallout } from "@/components/post/scan-callout";
+
+export const lead =
+  "On 10 July 2027 the EU anti-money laundering regulation starts to apply directly, and the Wwft is set to disappear. The UBO line moves, and existing client files need a planned refresh. You can do most of the preparation now.";
+
+export const sources = [
+  {
+    "name": "NOvA, state of play on the AML package and sanctions rules (in Dutch)",
+    "href": "https://www.advocatenorde.nl/nieuws/aml-pakket-en-sanctieregelgeving-stand-van-zaken-en-vooruitblik"
+  },
+  {
+    "name": "SRA, “Van Wwft naar AMLR: wat verandert er voor accountantskantoren”",
+    "href": "https://www.sra.nl/nieuwsoverzicht/2026/van-wwft-naar-amlr-wat-verandert-er-voor-accountantskantoren"
+  },
+  {
+    "name": "Regulation (EU) 2024/1624, the AMLR",
+    "href": "https://eur-lex.europa.eu/eli/reg/2024/1624/oj"
+  },
+  {
+    "name": "Wwft, current text (wetten.overheid.nl)",
+    "href": "https://wetten.overheid.nl/BWBR0024282/"
+  },
+  {
+    "name": "AMLA, guidelines on assessing and monitoring money laundering risks (2 December 2026)",
+    "href": "https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en"
+  },
+  {
+    "name": "Further reading: Accountant.nl, De Wwft is dood, lang leve AMLR (June 2026)",
+    "href": "https://www.accountant.nl/vaktechniek/2026/6/de-wwft-is-dood-lang-leve-amlr/"
+  },
+  {
+    "name": "Further reading: NOvA, guidance for lawyers on the new rules",
+    "href": "https://www.advocatenorde.nl/nieuws/nieuwe-anti-witwasregelgeving-op-komst-hoe-bereid-je-je-er-als-advocaat-op-voor"
+  }
+];
+
+For accountants, tax advisers, lawyers and notaries who fall under anti-money laundering rules, 2027 brings the biggest change in years. The Dutch Wwft, which most offices know well, will be replaced by EU rules that apply directly. The work is mostly about client files, and much of it can be planned now. This post is based on the regulation itself and on the SRA’s overview for accountancy firms. Lawyers and notaries should also read the guidance from their own bodies, linked below.
+
+## The date and what it means
+
+The EU’s anti-money laundering package takes effect on 10 July 2027. The bill that withdraws the Wwft went to parliament in November 2026 and is expected to take effect on the same date.<Ref n={1} /> Until then, firms keep working under the Wwft.<Ref n={2} /> There is no early switch to make; what you can do now is prepare.
+
+<DateLine
+  title="From Wwft to AMLR"
+  caption="The date of the EU regulation is fixed. How you prepare is up to you."
+  source="Regulation (EU) 2024/1624, AMLA and SRA."
+  points={[
+    { date: "Now", text: "The Wwft applies. Start with your client list.", state: "today" },
+    { date: "Spring 2027", text: "Plan the file refresh, update your risk assessment and set up sanctions screening.", state: "advice" },
+    { date: "Summer 2027", text: "The SRA plans a revised handbook for accountancy firms" },
+    { date: "10 July 2027", text: "The AMLR applies. AMLA’s guidance on suspicion indicators is due by the same date.", state: "key" },
+    { date: "1 January 2028", text: "AMLA’s guidelines on risk assessment and monitoring start to apply" },
+  ]}
+/>
+
+## Five changes that affect daily work
+
+According to the SRA, these are the main changes for accountancy firms.<Ref n={2} />
+
+**The UBO threshold moves.** Today a UBO is someone with “more than 25%” of ownership or control. Under the AMLR it becomes “25% or more”. A person who holds exactly 25% will then be in scope.<Ref n={3} /> Clients with a 25/25/25/25 or 50/25/25 structure are where this shows up first.
+
+**Existing client files must be refreshed on a risk basis.** Files must be updated at least once a year for higher-risk clients and at least every five years for other clients.<Ref n={3} /> For many firms that means a planned review cycle instead of updating files only when something changes.
+
+**Sanctions screening becomes an explicit part of due diligence.** Screening the client and the UBO against sanctions lists is now named as part of client due diligence.
+
+**The PEP definition is broader.** More people will count as politically exposed persons, so some existing clients may need a fresh check.
+
+**The risk assessment of your own firm gets wider.** The Wwft already asks you to assess your risks of money laundering and terrorist financing, and to keep that up to date.<Ref n={4} /> Under the AMLR this business-wide risk assessment (BWRA) must also cover the risk that financial sanctions are evaded.<Ref n={3} />
+
+<Matrix
+  title="What changes in your client files"
+  caption="The main changes for client due diligence. A summary, not legal advice: check the details with your professional body."
+  source="Regulation (EU) 2024/1624, the Wwft and the SRA overview."
+  head={["Topic", "Now, under the Wwft", "From 10 July 2027"]}
+  focus={2}
+  rows={[
+    ["UBO line", "More than 25%", "25% or more"],
+    ["Refreshing client files", "Keep data current, no fixed cycle", "At least every year for higher risk, at least every five years for others"],
+    ["Sanctions screening", "Not on the Wwft’s own list; sanctions law applies separately", "Part of due diligence, for client and UBO"],
+    ["Politically exposed persons", "Current definition", "Broader, for example some heads of local authorities"],
+    ["Risk assessment of your own firm", "Already required", "Also covers evasion of financial sanctions"],
+  ]}
+/>
+
+## Guidance still to come
+
+The new EU authority, AMLA, published its guidelines on risk assessment and ongoing monitoring on 2 December 2026. They apply from 1 January 2028.<Ref n={5} /> Its guidance on suspicion indicators is due by 10 July 2027, and the SRA plans a revised handbook for summer 2027.<Ref n={2} /> That means some details will only be clear shortly before the deadline. It is a reason to start on the parts that are already clear, not to wait for the rest.
+
+## Lawyers and notaries
+
+The SRA overview is written for accountancy firms. The NOvA has published guidance for lawyers on preparing for the new rules, and Accountant.nl ran a background piece in June 2026. Both are listed below as further reading. Notaries can ask the KNB what applies to them.
+
+## Where the workload sits, and where software can help
+
+The heaviest part of the transition is the client file refresh. For a firm with a few hundred clients, sorting them by risk, scheduling the reviews and checking UBO and sanctions data is a lot of repetitive work. This is where structured tools, and some AI, can help, for example by pre-checking a file against the new UBO threshold, pulling the relevant data together and flagging what is missing. We put that forward as our own view, not as a finding from the sources, and we found no independent evaluation of such tools in Dutch firms.
+
+Two limits matter. The professional remains responsible for client due diligence under the AMLR. And any tool that touches identity documents or UBO data handles some of the most sensitive data a firm holds. So software can prepare and flag; a named person checks and decides, and the data stays in an environment you control.
+
+## Practical steps for a small firm
+
+<div className="steps">
+
+1. **Export your client list and add a risk label** (high or other) to every active client. This is the basis for the refresh cycle.
+2. **Find the 25% cases.** Search for clients where someone holds exactly 25%. They may have an extra UBO from 10 July 2027.
+3. **Plan the refresh.** Higher-risk files at least every year, others at least every five years. Spread the work over the year rather than leaving it for June.
+4. **Set up sanctions screening** for clients and UBOs, and decide who does it and how it is recorded.
+5. **Extend your risk assessment** to cover sanctions evasion, using the AMLA guidelines. Update it when the new SRA handbook appears.
+
+</div>
+
+<ScanCallout
+  title="Which parts of the file refresh could be prepared for you?"
+  text="The free AI scan shows what software can collect and flag in your client files, and where a person has to decide."
+/>

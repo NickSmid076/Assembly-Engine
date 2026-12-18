@@ -1,0 +1,85 @@
+import { Bars } from "@/components/figures/bars";
+import { WritingTime } from "@/components/figures/writing-time";
+import { ScanCallout } from "@/components/post/scan-callout";
+
+export const lead =
+  "In an experiment published in Science, professionals with ChatGPT finished writing tasks 40% faster, with 18% better quality. The time moved from drafting to editing. Your team needs to be ready for that shift.";
+
+export const sources = [
+  {
+    "name": "Noy and Zhang (2023), Science, summary by Stanford SCALE",
+    "href": "https://scale.stanford.edu/publications/experimental-evidence-productivity-effects-generative-artificial-intelligence"
+  },
+  {
+    "name": "Noy and Zhang, working paper version (MIT, PDF)",
+    "href": "https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1_0.pdf"
+  }
+];
+
+Routine writing fills a large part of a professional firm’s week: client updates, engagement letters, summaries, delicate emails about a missed deadline or an unexpected tax bill. It is also the area where the research on AI is clearest. One of the best-known studies, published in Science in 2023, shows both the size of the gain and what changes for the people doing the work.
+
+## What was tested
+
+Researchers Noy and Zhang ran a preregistered online experiment with 453 college-educated professionals: marketers, grant writers, consultants, data analysts, HR professionals and managers. Each did incentivised writing tasks of 20 to 30 minutes that resembled real work, such as press releases, short reports and delicate emails. Half were given access to ChatGPT.<Ref n={1} /><Ref n={2} />
+
+## What they found
+
+In the published Science version, the time taken fell by 40% and the quality of the output rose by 18%. The differences between workers became smaller. And people who were given ChatGPT in the experiment were twice as likely to be using it in their real job two weeks later, and 1.6 times as likely two months later.<Ref n={1} />
+
+<Bars
+  title="Less time, and better text"
+  caption="AI cut the time for short professional writing tasks and raised the quality."
+  source="Noy and Zhang (2023), Science, 453 participants. The group without ChatGPT is set to 100."
+  max={120}
+  rows={[
+    { label: "Time per task, without ChatGPT", value: 100, show: "100", tone: "main" },
+    { label: "Time per task, with ChatGPT", value: 60, show: "60" },
+    { label: "Quality score, without ChatGPT", value: 100, show: "100", tone: "main" },
+    { label: "Quality score, with ChatGPT", value: 118, show: "118" },
+  ]}
+/>
+
+## Where the time went
+
+The earlier working paper looked at how people spent their time. ChatGPT mostly replaced effort on the rough first draft. Time shifted away from drafting and toward generating ideas and editing.<Ref n={2} />
+
+This is the part that matters most for a firm. AI does not remove the writing job. It changes it. The skill that counts shifts from producing a first draft to judging one: is this accurate, is it right for this client, is the tone correct, is anything missing?
+
+<WritingTime />
+
+## Narrowing the gap between colleagues
+
+One more finding deserves attention. AI reduced the differences between workers.<Ref n={1} /> In a small firm, that usually means the person who struggles most with writing benefits most. A junior who takes an hour over a sensitive email to a client may produce a solid draft in much less time. That is good news for capacity, as long as someone with experience still reads what goes out. A clearer draft is not automatically a correct one.
+
+## Why some people stopped using it
+
+The study’s limits are useful too. The tasks were short and self-contained, with little company-specific context. People who did not keep using ChatGPT said it lacked context about their company or clients. And 10% to 20% of the comparison group also used ChatGPT, so the measured effects are, if anything, on the low side.<Ref n={2} />
+
+The missing-context complaint will sound familiar to anyone who has asked a chatbot to draft a client letter. A generic tool does not know your client, your templates, your house style or what was agreed last year. That is the main reason AI drafts often need heavy rewriting in a professional setting.
+
+## What this means for your firm
+
+**Start with routine writing.** Engagement letters, client updates and file summaries are the clearest quick wins: bounded, frequent and easy to check.
+
+**Train editing and checking, not just prompting.** If the job becomes judging drafts, staff need to be good at it. That means knowing what a correct, complete client letter looks like, and spotting what is missing.
+
+**Give the AI your context.** Templates, previous letters and house style turn a generic draft into a useful one. Without that, people tend to give up, as the study’s non-users did.
+
+**Let people try it on real work.** Hands-on use on a real task made people twice as likely to keep using AI two weeks later. A demo in a meeting is not the same.
+
+## Practical steps for a small firm
+
+<div className="steps">
+
+1. **Pick one recurring document**, such as the annual client update letter or a standard engagement letter.
+2. **Collect three good examples** and your house style notes, and use them every time you ask AI for a draft.
+3. **Write a short editing checklist** for that document: facts, figures, client name and situation, tone, anything promised.
+4. **Run a one-hour hands-on session** where each person drafts a real document with AI and edits it with the checklist.
+5. **Compare time and quality** on the next ten documents against the last ten.
+
+</div>
+
+<ScanCallout
+  title="Which documents should you start with?"
+  text="The free AI scan looks at the letters and updates your office writes again and again."
+/>

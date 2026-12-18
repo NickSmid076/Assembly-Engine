@@ -1,0 +1,47 @@
+import { Matrix } from "@/components/figures/matrix";
+import { LegalPage } from "@/components/site/legal-page";
+import { pageMeta } from "@/lib/site";
+
+export const metadata = pageMeta(
+  "Cookies",
+  "This website sets two cookies, both for statistics and only if you accept them.",
+  "/cookies",
+);
+
+<LegalPage
+  title="Cookies"
+  lead="Two cookies, both for statistics, and only if you say yes."
+  updated="18 December 2026"
+>
+
+## What is stored on your device
+
+<Matrix
+  title="Everything this website stores"
+  caption="There are no advertising cookies, and no cookies from social media."
+  head={["Name", "What it does", "When", "How long"]}
+  focus={2}
+  rows={[
+    ["_ga", "Lets Google Analytics tell visitors apart", "Only after you accept", "Up to 2 years"],
+    ["_ga_XPNXBFKZ2T", "Remembers your visit for Google Analytics", "Only after you accept", "Up to 2 years"],
+    ["ae-consent", "Remembers your choice. This is not a cookie but a note in your browser, and it is not sent to us.", "When you accept or decline", "Until you clear your browser"],
+  ]}
+/>
+
+## What we use Google Analytics for
+
+We want to know which pages get read, so that we can write more of what is useful. Until you accept, nothing is loaded from Google and nothing is sent to it.
+
+After you accept, Google receives the pages you visit, details about your device and browser, and your approximate location. We have switched off Google’s advertising features. The data may be handled in the United States. Read more about that on the [privacy page](/privacy).
+
+## Change your mind
+
+Choose “Cookie settings” at the bottom of every page. If you decline there, both statistics cookies are deleted and later pages are no longer counted. Declining changes nothing about how the website works for you.
+
+You can also delete or block cookies in the settings of your browser.
+
+## Questions
+
+Email [nick@assembly-engine.com](mailto:nick@assembly-engine.com).
+
+</LegalPage>

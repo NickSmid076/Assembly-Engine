@@ -1,0 +1,134 @@
+import { DateLine } from "@/components/figures/timeline";
+import { Matrix } from "@/components/figures/matrix";
+import { ScanCallout } from "@/components/post/scan-callout";
+
+export const lead =
+  "Lawyers who charge by the hour may only bill the time they really spent. Accountants hear that human judgement stays in the lead. Notaries have their own AI guide. A side-by-side look at what the Dutch professional bodies say.";
+
+export const sources = [
+  {
+    "name": "NOvA, campaign and revised AI recommendations (12 Nov 2026)",
+    "href": "https://www.advocatenorde.nl/nieuws/nova-start-campagne-over-verantwoord-ai-gebruik-en-de-herziene-aanbevelingen-ai-de"
+  },
+  {
+    "name": "NOvA, Aanbevelingen AI in de advocatuur 2026 (PDF, in Dutch)",
+    "href": "https://www.advocatenorde.nl/sites/default/files/2026-11/Aanbevelingen%20AI%20in%20de%20advocatuur%202026%20DEF.pdf"
+  },
+  {
+    "name": "NBA and NOREA, Leidraad 2: AI Toegepast (PDF, in Dutch)",
+    "href": "https://www.nba.nl/siteassets/tools-en-ondersteuning/publicaties/2026/20260604-ai-leidraad-2-ai-toegepast.pdf"
+  },
+  {
+    "name": "Accountant.nl, “NBA en NOREA publiceren nieuwe leidraad voor AI-toepassing” (5 Jun 2026)",
+    "href": "https://www.accountant.nl/nieuws/2026/6/nba-en-norea-publiceren-nieuwe-leidraad-voor-ai-toepassing/"
+  },
+  {
+    "name": "Accountancy Vanmorgen, “NBA komend jaar live met eigen AI-assistent voor accountants” (23 Nov 2026)",
+    "href": "https://www.accountancyvanmorgen.nl/2026/11/23/nba-komend-jaar-live-met-eigen-ai-assistent-voor-accountants/"
+  },
+  {
+    "name": "Accountant.nl, NBA information page on AI for the PE portfolio (Oct 2026)",
+    "href": "https://www.accountant.nl/nieuws/2026/10/ai-kan-accountants-helpen-bij-opstellen-pe-portfolio-de-nba-laat-op-een-nieuwe-informatiepagina-zien-hoe-accountants-ai-praktisch-en-verantwoord-kunnen-inzetten-als-hulpmiddel-bij-hun-professionele-ontwikkeling.-ai-kan-accountants-helpen-om-hun-pe-portfol"
+  },
+  {
+    "name": "KNB, the AI-weegschaal for notaries (20 November 2025, in Dutch)",
+    "href": "https://www.knb.nl/actueel/nieuws/ai-weegschaal-helpt-notariaat-ai-veilig-gebruiken/"
+  },
+  {
+    "name": "KNB, practical questions about using AI (18 December 2025, in Dutch)",
+    "href": "https://www.knb.nl/actueel/nieuws/praktische-vragen-gebruik-ai/"
+  },
+  {
+    "name": "KNB, renewed model agreement for data processing (10 December 2026, in Dutch)",
+    "href": "https://www.knb.nl/actueel/nieuws/modelovereenkomst-gegevensverwerking-vernieuwd/"
+  }
+];
+
+The AI Act sets the legal floor. Your professional body sets the expectations your clients, your insurer and your disciplinary board will measure you against. In 2026 both the Dutch Bar and the accountancy bodies published new AI guidance. Neither is binding law, but expect both to be used as a reference when something goes wrong. Here is what they say, side by side.
+
+## NOvA: revised recommendations for lawyers
+
+On 12 November 2026 the Nederlandse Orde van Advocaten (NOvA) published revised “Aanbevelingen AI in de advocatuur 2026”, together with a campaign called “Zo klopt het”. The NOvA describes the new version as more nuanced, with fewer general rules and a risk-based framework that covers the whole firm. The recommendations are not binding; the AI Act and the GDPR apply regardless.<Ref n={1} />
+
+These points matter most for a small firm:<Ref n={2} />
+
+- **Bill the time you really spent.** If you charge by the hour, hours that AI saved are not hours you can bill. A fixed fee may include the cost of AI.
+- **Tell clients how you use AI.** Do that as standard. Ask for consent first in specific cases, for example when nobody checks the output, when secrecy is not assured, or when a client is likely to object.
+- **The lawyer stays responsible** and has to check the output.
+- **Set limits for AI agents.** A person oversees every step that has legal effect.
+- **Juniors keep learning the craft.** They go on building core skills by hand. The NOvA does not forbid them to use AI.
+- **Warn clients about public chatbots.** A client who pastes your letter into one can put confidentiality at risk.
+
+The billing point has the biggest consequences. If time saved cannot be billed by the hour, the business case for AI in a law firm shifts toward fixed fees, capacity and quality, not more billable hours.
+
+## NBA and NOREA: “Leidraad 2: AI Toegepast”
+
+On 4 June 2026 the NBA (accountants) and NOREA (IT auditors) handed over “Leidraad 2: AI Toegepast”. It contains dozens of practical examples, from journal entries and contract review to fraud detection and ESG. It is aimed at public accountants, IT auditors, SME accountants and others. One line sums up its position: “het menselijk oordeel blijft leidend”, human judgement stays in the lead. It also says that client data may not simply go into public tools such as the free ChatGPT.<Ref n={3} /><Ref n={4} />
+
+The NBA is also building its own AI assistant. It will answer technical questions from controlled NBA sources, such as the HRA, handreikingen and alerts, with references. Development started in September 2026 and launch is planned for 2027, depending on pilot results.<Ref n={5} /> In October 2026 the NBA also published guidance on using AI for the PE (permanent education) portfolio.<Ref n={6} />
+
+<Matrix
+  title="Lawyers and accountants, side by side"
+  caption="Where two Dutch professional bodies stand on AI, December 2026. Our summary: read the original before you rely on it."
+  source="NOvA, Aanbevelingen AI in de advocatuur 2026. NBA and NOREA, Leidraad 2: AI Toegepast."
+  head={["Topic", "Lawyers (NOvA)", "Accountants (NBA and NOREA)"]}
+  rows={[
+    ["Status", "Recommendations, not binding", "Guidance with practical examples"],
+    ["Checking the output", "The lawyer stays responsible and checks it", "Human judgement stays in the lead"],
+    ["Telling clients", "Inform them as standard. Ask consent first in specific cases.", "Not addressed"],
+    ["Billing", "By the hour: only time really spent. A fixed fee may include AI costs.", "Not addressed"],
+    ["Public AI tools", "Warn clients that pasting your letters into them can harm confidentiality", "Client data may not simply go into them"],
+    ["Juniors", "Keep building core skills by hand. Using AI is allowed.", "Not compared here"],
+  ]}
+/>
+
+## Where the two agree
+
+On the main point, the two bodies agree. The professional stays responsible. Output must be checked. Human judgement is not optional. And both are careful with client data in public AI tools.
+
+## What about notaries and tax advisers?
+
+Notaries have guidance of their own. The KNB published an “AI-weegschaal” in November 2025 to help offices weigh up the use of AI,<Ref n={7} /> with answers to practical questions a month later.<Ref n={8} /> On 10 December 2026 it renewed its model agreement for data processing. That now has clauses on AI, including a ban on training models with the office’s data.<Ref n={9} />
+
+Tax advisers who are also accountants will recognise the NBA line; others can reasonably use both documents as a benchmark until their own body publishes something.
+
+## What this means for how you work
+
+Three practical consequences follow for any small firm, whatever its profession.
+
+First, **document your checks**. If the professional is responsible for AI output, you want to be able to show who checked what. An approval step in the workflow, with a name and a date, is stronger than a general instruction to “be careful”.
+
+Second, **talk to clients about AI**. For lawyers, the NOvA recommends doing so as standard. For others, a short paragraph in your engagement letter about which AI tools you use and how client data is protected answers the question before a client asks it.
+
+Third, **rethink pricing where AI changes the work**. The NOvA’s line on billing is specific to lawyers, but the logic applies more widely. If AI makes a task faster, an hourly price passes all of that gain to the client. A fixed price lets the firm and the client share it.
+
+<DateLine
+  title="A year of guidance on AI"
+  caption="What the Dutch professional bodies published, and what is coming."
+  source="NOvA, NBA, KNB, Accountant.nl and Accountancy Vanmorgen."
+  points={[
+    { date: "4 June 2026", text: "NBA and NOREA present Leidraad 2: AI Toegepast", state: "past" },
+    { date: "September 2026", text: "The NBA starts building its own AI assistant", state: "past" },
+    { date: "October 2026", text: "NBA guidance on using AI for the training portfolio", state: "past" },
+    { date: "12 November 2026", text: "NOvA publishes its revised recommendations", state: "key" },
+    { date: "10 December 2026", text: "The KNB renews its model data agreement, now with AI clauses", state: "past" },
+    { date: "2027", text: "The NBA plans to launch its assistant, if the tests go well" },
+  ]}
+/>
+
+## Practical steps for a small firm
+
+<div className="steps">
+
+1. **Download your body’s document** and read the sections on client consent, verification and confidentiality. Note anything your current practice does not cover.
+2. **Add an AI paragraph to your engagement letter.** Say which tools you use, that a professional checks all output, and how client data is protected. Lawyers: decide in which cases you ask for consent first.
+3. **Build one named check into each AI-assisted workflow.** The person who signs the work confirms they verified it.
+4. **Plan how juniors learn.** Decide which tasks trainees first learn to do by hand.
+5. **Review fixed-fee options** for work that AI is making faster.
+
+</div>
+
+<ScanCallout
+  title="Does your AI use match your professional rules?"
+  text="The free AI scan puts your current AI use next to the guidance from your own professional body."
+/>

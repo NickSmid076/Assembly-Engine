@@ -1,0 +1,98 @@
+import { Bars } from "@/components/figures/bars";
+import { PressureLoop } from "@/components/figures/cycle";
+import { ScanCallout } from "@/components/post/scan-callout";
+
+export const lead =
+  "Many accounting, law and notary firms are short of people, and more than half of young lawyers say their workload is too high. Hiring alone will not fix it. Here is what the evidence points to instead.";
+
+export const sources = [
+  {
+    "name": "Accountancy Vanmorgen, ING on rates and staff shortages, citing CBS (12 Feb 2025)",
+    "href": "https://www.accountancyvanmorgen.nl/2025/02/12/ing-verwacht-tariefstijging-accountantsdiensten-van-zeker-45-door-personeelstekorten/"
+  },
+  {
+    "name": "Accountancy Vanmorgen, Conjunctuurenquête April 2025 (30 May 2025)",
+    "href": "https://www.accountancyvanmorgen.nl/2025/05/30/accountants-maken-meeste-werk-van-automatisering-als-oplossing-personeelstekort/"
+  },
+  {
+    "name": "Exact MKB Barometer 2026, Accountancy report (vendor data, fieldwork by Markteffect, PDF in Dutch)",
+    "href": "https://files.exact.com/static/web/pdf/mkb-barometer/2026/Rapport%20MKB%20Barometer%202026%20NL%20-%20Accountancy.pdf"
+  },
+  {
+    "name": "NOvA, factsheet survey of young lawyers (3 Mar 2026)",
+    "href": "https://www.advocatenorde.nl/sites/default/files/2026-03/NOvA_Peiling_onder_jonge_advocaten_2025_20260303.pdf"
+  },
+  {
+    "name": "Accountant.nl, “Werkdruk geagendeerd” (5 Dec 2025)",
+    "href": "https://www.accountant.nl/achtergrond/2025/12/werkdruk-geagendeerd/"
+  },
+  {
+    "name": "Accountancy Vanmorgen, “Hierom verlaten jonge accountants het vak” (17 Oct 2024)",
+    "href": "https://www.accountancyvanmorgen.nl/2024/10/17/hierom-verlaten-jonge-accountants-het-vak/"
+  },
+  {
+    "name": "Accountancy Vanmorgen, Visionplanner survey (11 Nov 2025, vendor data)",
+    "href": "https://www.accountancyvanmorgen.nl/2025/11/11/accountancy-onder-druk-technologische-adoptie-en-personeelstekort-grootste-uitdagingen/"
+  }
+];
+
+The staff shortage in Dutch professional services is not news. What is useful is to look at what the numbers say about the effects, who feels them most and what firms are already doing about it. The short version: the pressure lands hardest on younger staff, and it is closely tied to problems that can be fixed in the workflow.
+
+## How big the shortage is
+
+Nearly two-thirds of accounting, law and notary firms report a staff shortage, according to the CBS business survey as cited by ING.<Ref n={1} /> In the April 2025 Conjunctuurenquête, 61% of small businesses across all sectors reported a shortage.<Ref n={2} />
+
+Among accountancy and administration firms in the Exact MKB Barometer 2026 (vendor data), 38% have open vacancies, with an average of five per firm. The most cited consequence of the shortage is work pressure and stress, named by 57%.<Ref n={3} /> For a firm of 5 to 50 people, five open positions is a large share of capacity.
+
+## Who feels it most
+
+The clearest recent data comes from the Dutch Bar. In a NOvA survey of 521 young lawyers (up to seven years in practice, fieldwork October 2025, published March 2026), 56.5% rated their workload as high or too high. 60.8% work 40 to 50 hours a week and 17.8% work more than 50. Only 50.9% expect to still be at their current firm in five years, and 8.7% expect to have left the profession. Nearly a quarter, 23.1%, are dissatisfied or very dissatisfied with their work-life balance.<Ref n={4} />
+
+<Bars
+  title="Young lawyers in the Netherlands"
+  caption="Only about half expect to be at the same firm in five years."
+  source="NOvA survey of 521 young lawyers, October 2025, published 3 March 2026."
+  rows={[
+    { label: "Rate their workload as high or too high", value: 56.5, tone: "warn" },
+    { label: "Expect to be at the same firm in five years", value: 50.9 },
+    { label: "Are dissatisfied with their work-life balance", value: 23.1, tone: "main" },
+    { label: "Work more than 50 hours a week", value: 17.8, tone: "main" },
+  ]}
+/>
+
+In accountancy the pattern is similar, though the data is older. Earlier NBA Young Profs surveys found workload remained high. ROA research says high workload is still one of the main reasons young accountants leave early, and research at Nyenrode links busy-season pressure to lost interest in the profession.<Ref n={5} /> The reasons young accountants give include combining study with work, little autonomy in the first four to five years, feeling unheard, and more work for those who stay when colleagues leave.<Ref n={6} />
+
+That last reason describes a loop. When someone leaves, their work goes to the people who stay, and the pressure on them grows.
+
+## The chain behind the pressure
+
+Put these findings next to the survey on peak workload, and a chain appears. Accountancy firms name chasing missing client information (52%) and late client data (50%) as the main causes of peak workload.<Ref n={3} /> With too few people, that peak turns into stress. Stress is a main reason people leave. And each departure makes the peak worse for the rest.
+
+This is our reading of how the findings connect, not something one study measured. But it points to where a small firm can break the chain: at the start, in the workflow, rather than only at the end, in recruitment.
+
+<PressureLoop />
+
+## What firms are already doing
+
+Firms are not standing still. In the 2025 business survey, 45.7% of firms in accountancy, legal and tax services responded to the shortage with automation. Among accountants and administration offices, 65.5% invest in automation to raise productivity, the highest of any sector, and 37.6% improve working conditions.<Ref n={2} />
+
+On retention, flexibility in hours and location is associated with people staying.<Ref n={5} />
+
+One warning for anyone planning to use AI as part of the answer. In a vendor survey by Visionplanner, 51% of management was very positive about AI, against 22% of the wider workforce.<Ref n={7} /> If staff see AI as one more thing imposed on them in busy season, it will add to the pressure rather than relieve it.
+
+## Practical steps for a small firm
+
+<div className="steps">
+
+1. **Ask your team where the peak comes from.** A 30-minute conversation after busy season tells you more than any survey.
+2. **Remove one source of avoidable work.** Document chasing, re-keying data or searching for files are common candidates.
+3. **Protect knowledge from leaving.** Write down how your most experienced people handle the five most common tasks, so it stays when they go on holiday or leave.
+4. **Offer flexibility where you can**, in hours or location, since it is linked to people staying.
+5. **Introduce AI with staff, not to them.** Start with a task they want to get rid of, and let them shape how it works.
+
+</div>
+
+<ScanCallout
+  title="What is costing your team the most energy?"
+  text="The free AI scan takes two routine tasks off the pile and shows what it would take to make them lighter."
+/>

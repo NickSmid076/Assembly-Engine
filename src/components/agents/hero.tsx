@@ -1,0 +1,26 @@
+import { ArrowRight } from "lucide-react";
+import { PageHero } from "@/components/shared/page-hero";
+import { ButtonLink } from "@/components/ui/button";
+import { HeroStage } from "./hero-stage";
+
+export function Hero() {
+  return (
+    <PageHero
+      title="Routine work, handed to an agent"
+      text="An AI agent takes one routine task, does the steps inside your own systems and stops when a person needs to decide."
+      actions={
+        <>
+          <ButtonLink size="lg" href="/free-ai-scan">
+            Free AI scan
+            <ArrowRight aria-hidden size={18} />
+          </ButtonLink>
+          <ButtonLink variant="outline" size="lg" href="#anatomy">
+            Follow one task
+          </ButtonLink>
+        </>
+      }
+    >
+      <HeroStage />
+    </PageHero>
+  );
+}
