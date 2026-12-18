@@ -1,0 +1,82 @@
+import { Matrix } from "@/components/figures/matrix";
+import { LegalPage } from "@/components/site/legal-page";
+import { pageMeta, SITE } from "@/lib/site";
+
+export const metadata = pageMeta(
+  "Privacy",
+  "Which personal data this website collects, why, how long it is kept and what you can ask for.",
+  "/privacy",
+);
+
+<LegalPage
+  title="Privacy"
+  lead="What this website knows about you, why, and how to have it removed."
+  updated="18 December 2026"
+>
+
+## Who is responsible
+
+Assembly Engine is the one-person business of Nick Smid in Breda, the Netherlands, registered at the KVK under number {SITE.kvk}. For anything about your data, email [nick@assembly-engine.com](mailto:nick@assembly-engine.com).
+
+This page is about the website and the contact that follows from it. If we work on a project for your firm, the agreements about your data are in the contract for that project.
+
+## What we collect, and why
+
+<Matrix
+  title="Your data, one purpose at a time"
+  caption="Each kind of data is used only for the purpose next to it. We do not sell data, and we do not use it for advertising."
+  head={["When", "What we receive", "Why we may use it", "How long we keep it"]}
+  rows={[
+    ["You send a question", "Name, email address, your question, and your firm if you fill it in", "To answer you, and to take steps you ask for before a possible contract", "Up to 12 months after our last contact"],
+    ["You ask for the free AI scan", "Name, email address, firm, size of the firm, and the task you describe", "To prepare and carry out the scan you asked for", "Up to 12 months after our last contact"],
+    ["You subscribe to the newsletter", "Email address, and the IP address you signed up from as proof of your consent", "You gave consent", "Until you unsubscribe"],
+    ["You accept statistics", "Pages you visit, your device and browser, and your approximate location", "You gave consent", "Up to 14 months. Totals without personal details can stay longer."],
+    ["You open any page", "IP address and technical details of the request", "Our legitimate interest in a site that works and is secure", "A short time, in the logs of our hosting company"],
+  ]}
+/>
+
+If you become a client, we keep what tax law asks us to keep, such as invoices, for seven years.
+
+You are never obliged to fill in a form. Without a name and an email address, though, we cannot answer you. Please do not send client data, passwords or health information through this website.
+
+## Who else handles it
+
+We use these companies to run the website and to stay in touch with you:
+
+- **Vercel** hosts the website.
+- **Resend** delivers the messages from the contact and scan forms.
+- **Microsoft** runs our mailbox.
+- **Laposta**, a Dutch company, sends the newsletter.
+- **Google** measures visits, only if you accept that. Read more on the [cookies page](/cookies).
+- **Cal.com** runs the calendar if you choose to book a call. You then leave this website, and their own privacy statement applies as well.
+
+We share data with others only if the law requires it.
+
+## Data outside Europe
+
+Vercel, Resend, Microsoft, Google and Cal.com are American companies, or have American parts. Your data can be handled in the United States. Resend, for example, stores messages there for 30 days. For such transfers we rely on the safeguards that European privacy law provides: the standard contractual clauses of the European Commission, or the EU-US Data Privacy Framework for companies that take part in it.
+
+## Automatic decisions
+
+We do not make decisions about you by computer alone, and we do not build a profile of you.
+
+## Your rights
+
+You can ask us to:
+
+- show you which data we have about you
+- correct it or delete it
+- use it less, or stop using it
+- give it to you in a file that you can take elsewhere
+
+You can withdraw consent at any time. For the newsletter, use the link at the bottom of each email. For statistics, choose “Cookie settings” at the bottom of every page. What happened before that moment stays lawful.
+
+Email [nick@assembly-engine.com](mailto:nick@assembly-engine.com) and you get an answer within a month. We may ask you something to make sure that it is really you.
+
+Not happy with how we handle your data? Tell us first if you like, so we can fix it. You can also file a complaint with the Dutch data protection authority, the [Autoriteit Persoonsgegevens](https://www.autoriteitpersoonsgegevens.nl).
+
+## Changes
+
+If the website starts to collect something else, we change this page and the date at the top.
+
+</LegalPage>

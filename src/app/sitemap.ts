@@ -13,6 +13,8 @@ const PATHS = [
   "/insights",
   "/about",
   "/contact",
+  "/privacy",
+  "/cookies",
 ];
 export default function sitemap(): MetadataRoute.Sitemap {
   const posts = ARTICLES.flatMap((a) =>

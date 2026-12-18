@@ -4,7 +4,6 @@ export const SITE = {
   email: "nick@assembly-engine.com",
   calUrl: "https://cal.com/nick-assembly-engine/30min",
   gaId: "G-XPNXBFKZ2T",
-  // Fill these in before launch. They show up in the footer and on the contact page.
   kvk: "86577182",
   btw: "NL003978877B58",
 };
@@ -59,9 +58,7 @@ export const NAV: (NavLink & { match: string; items?: NavLink[] })[] = [
 export const PENDING: Record<string, string> = {
   "sample-report": "Sample scan report",
   "web-design-and-branding": "Web design and branding",
-  privacy: "Privacy",
   terms: "Terms",
-  cookies: "Cookies",
   "ai-transparency": "AI transparency",
   "dpa-template": "DPA template",
 };

@@ -8,10 +8,7 @@ import { NAV, SERVICES, SITE } from "@/lib/site";
 const COLUMNS = [
   {
     title: "Services",
-    links: [
-      ...SERVICES,
-      { label: "Free AI scan", href: "/free-ai-scan" },
-    ],
+    links: [...SERVICES, { label: "Free AI scan", href: "/free-ai-scan" }],
   },
   {
     title: "Company",

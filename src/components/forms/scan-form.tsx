@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { requestScan } from "@/app/actions";
 import { Button, ButtonLink } from "@/components/ui/button";
@@ -109,6 +110,16 @@ export function ScanForm() {
             Next you pick a time for the call. No client data needed, and no
             access to your systems.
           </span>
+          <p className="text-[14px] leading-[1.5] text-ink-600">
+            Read on the{" "}
+            <Link
+              href="/privacy"
+              className="text-signal underline underline-offset-2"
+            >
+              privacy page
+            </Link>{" "}
+            what happens to your details.
+          </p>
         </form>
       )}
     </div>

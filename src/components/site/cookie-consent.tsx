@@ -1,5 +1,6 @@
 "use client";
 // Google Analytics loads only after the visitor accepts. Until then nothing goes to Google.
+import Link from "next/link";
 import Script from "next/script";
 import { useEffect, useSyncExternalStore } from "react";
 import { Button } from "@/components/ui/button";
@@ -119,7 +120,13 @@ gtag('config', '${SITE.gaId}', { allow_google_signals: false, allow_ad_personali
           >
             Google Analytics shows us which pages get read. It sets cookies, so
             we only turn it on if you agree. We don&apos;t use advertising
-            cookies.
+            cookies.{" "}
+            <Link
+              href="/cookies"
+              className="text-signal underline underline-offset-2"
+            >
+              More about cookies
+            </Link>
           </p>
           {/* Declining takes exactly as much effort as accepting. */}
           <div className="mt-4 grid grid-cols-2 gap-2">

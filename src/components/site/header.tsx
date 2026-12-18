@@ -18,7 +18,13 @@ const currentIn = (path: string, match: string) =>
   path === match || path.startsWith(`${match}/`) ? "true" : undefined;
 
 /** Opens on hover with a mouse, and on click, tap, Enter or Space. */
-function Dropdown({ item, path }: { item: (typeof NAV)[number]; path: string }) {
+function Dropdown({
+  item,
+  path,
+}: {
+  item: (typeof NAV)[number];
+  path: string;
+}) {
   const [open, setOpen] = useState(false);
   const root = useRef<HTMLDivElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);

@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { sendContact } from "@/app/actions";
 import { Button } from "@/components/ui/button";
@@ -126,6 +127,16 @@ export function ContactForm() {
           <Button type="submit" size="lg" disabled={pending}>
             {pending ? "Sending…" : "Send message"}
           </Button>
+          <p className="text-[14px] leading-[1.5] text-ink-600">
+            Read on the{" "}
+            <Link
+              href="/privacy"
+              className="text-signal underline underline-offset-2"
+            >
+              privacy page
+            </Link>{" "}
+            what happens to your details.
+          </p>
         </form>
       )}
     </div>
