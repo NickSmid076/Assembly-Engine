@@ -8,11 +8,12 @@ export function Packages() {
       <Container className="flex flex-col gap-12 py-28">
         <div className="flex flex-col gap-5">
           <h2 className="type-title max-w-190">
-            <Words>Four packages. Take one, or stack them.</Words>
+            <Words>Four packages. Each includes the one before.</Words>
           </h2>
           <p className="max-w-160 text-[18px] leading-[1.55] text-ink-600">
-            They follow the order most firms need: fix what is broken, build
-            what is missing, get found, then pay for extra reach.
+            They build on each other: fix what is broken, build what is
+            missing, get found, then pay for extra reach. A higher package
+            contains everything in the ones below it.
           </p>
         </div>
         <div className="rvs grid gap-4 lg:grid-cols-2">
@@ -42,7 +43,7 @@ export function Packages() {
           ))}
         </div>
         <p className="text-[16px] text-ink-600">
-          You get the price in writing before any work starts.
+          One-off prices are paid once. Findability and advertising then continue per month. You get the price in writing before any work starts.
         </p>
       </Container>
     </section>

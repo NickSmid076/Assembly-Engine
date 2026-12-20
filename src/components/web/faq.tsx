@@ -23,7 +23,7 @@ const ITEMS = [
   ],
   [
     "What does it cost?",
-    "Website fixes cost up to €50, a new website €250, findability €350 and advertising €500, with the ad budget on top. You get the price in writing before any work starts.",
+    "Each package includes the ones before it. Website fixes cost up to €50 once, and a new website €250 once. Findability is €350 once and then €250 a month. Advertising is €500 once and then €350 a month, excluding the ad budget.",
   ],
 ] as const;
 
