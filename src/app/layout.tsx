@@ -17,11 +17,11 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Assembly Engine: private AI and agents for professional firms",
+    default: "Assembly Engine: private AI, agents and websites for professional firms",
     template: "%s | Assembly Engine",
   },
   description:
-    "Private AI, back-office agents and AI governance for professional firms in the Netherlands. Built in your own environment, with a person approving every step.",
+    "Custom agents and automation, a secured Microsoft cloud workspace, AI governance and websites that get found, for professional firms in the Netherlands. Built in your own environment.",
   openGraph: { siteName: SITE.name, locale: "en_GB", type: "website" },
   twitter: { card: "summary_large_image" },
 };

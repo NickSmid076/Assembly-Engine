@@ -144,3 +144,32 @@ export function useDocuments() {
     diFiledOp: phase >= 6 ? 1 : 0,
   };
 }
+
+const CHECKS: [name: string, state: string, ok: boolean][] = [
+  ["A second step at sign-in, for everyone", "on for 14 of 14 accounts", true],
+  ["Old sign-in methods without it", "still allowed, switch off", false],
+  ["Administrator accounts", "2, separate from daily accounts", true],
+  ["Laptops and phones with company data", "2 of 16 are not managed", false],
+  ["Links shared outside the firm", "expire after 30 days", true],
+  ["Backup of mail and files", "restore tested this month", true],
+];
+
+export function useSecurity() {
+  const s = useStage();
+  const done = s.reduce ? 6 : s.sec % 10;
+  const seen = CHECKS.slice(0, done);
+  const gaps = seen.filter((c) => !c[2]).length;
+  return {
+    ...s,
+    inOrder: seen.length - gaps,
+    summary:
+      done < 6
+        ? `Checking setting ${done + 1} of 6.`
+        : "Two gaps to close, and both are a change of settings, not a purchase.",
+    checks: CHECKS.map(([name, state, ok], i) => ({
+      name,
+      state: i < done ? state : i === done ? "checking" : "not checked yet",
+      tone: (i >= done ? "wait" : ok ? "ok" : "fix") as "ok" | "fix" | "wait",
+    })),
+  };
+}

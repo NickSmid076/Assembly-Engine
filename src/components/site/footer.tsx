@@ -12,10 +12,7 @@ const COLUMNS = [
   },
   {
     title: "Company",
-    links: [
-      ...NAV.slice(1),
-      { label: "Web design and branding", href: "/web-design-and-branding" },
-    ],
+    links: NAV.slice(1),
   },
 ];
 const LEGAL = [
@@ -34,7 +31,7 @@ export function Footer() {
           <div className="flex flex-col gap-4">
             <Logo tone="white" />
             <p className="max-w-60 text-[14px] leading-[1.55] text-on-dark-muted">
-              Private AI, agents and automation for professional firms. Breda,
+              Private AI, agents and websites for professional firms. Breda,
               working remotely.
             </p>
           </div>

@@ -5,19 +5,19 @@ const ROWS = [
     price: "€500",
     when: "1 to 3 weeks",
     name: "Starter",
-    text: "A small workspace on one source, or one document type read automatically. Counts toward a full build within 60 days.",
+    text: "A small workspace on one source, one document type read automatically, or a security baseline check of your tenant. Counts toward a full build within 60 days.",
   },
   {
     price: "Fixed",
     when: "quoted in writing",
     name: "Full build",
-    text: "More sources, more document types, connected to the systems your team uses, with a handover.",
+    text: "More sources and document types, the infrastructure put in order and the security gaps closed, with a handover.",
   },
   {
     price: "From €250",
     when: "a month, stop any month",
     name: "Care and Run",
-    text: "New documents added, accuracy checked, updates when Microsoft changes something.",
+    text: "New documents added, accuracy and security settings checked, updates when Microsoft changes something.",
   },
 ];
 

@@ -26,7 +26,7 @@ export function Rules() {
     <section>
       <Container className="flex flex-col gap-12 py-24">
         <h2 className="type-title">
-          <Words>Four rules, whichever you pick.</Words>
+          <Words>Four rules for everything built with AI.</Words>
         </h2>
         <Facts items={[...RULES]} className="lg:grid-cols-4 lg:gap-x-10" />
       </Container>

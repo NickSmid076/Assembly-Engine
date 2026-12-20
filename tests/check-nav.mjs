@@ -6,7 +6,7 @@ import { chromium } from "playwright";
 const base = process.env.BASE ?? "http://localhost:3411";
 const shots = process.argv[2];
 const browser = await chromium.launch();
-const COUNT = { Services: 4, Industries: 5 };
+const COUNT = { Services: 5, Industries: 5 };
 
 async function desktop() {
   const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });

@@ -172,7 +172,7 @@ export default function Page() {
               "Scope: one document type, your own folder structure, a weekly check on accuracy.",
           },
           {
-            service: "Private AI Workspace",
+            service: "Microsoft Cloud and Security",
             title: "Ask your own models.",
             text: "A private assistant on your model clauses or manuals that shows the page behind every answer.",
             scope: "Scope: one source, one team, no client files needed.",

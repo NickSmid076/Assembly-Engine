@@ -45,7 +45,7 @@ export function CompareStage() {
           {v.prWhy}
         </p>
         <div className="flex flex-wrap items-center justify-between gap-4 border-t border-ink-100 pt-4">
-          <span className="text-[15px] text-ink-600">Starter from €500</span>
+          <span className="text-[15px] text-ink-600">{v.prPrice}</span>
           <MoreLink href={v.prHref}>See this service</MoreLink>
         </div>
       </div>

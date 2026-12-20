@@ -3,7 +3,7 @@ import { Words } from "@/components/ui/kinetic";
 
 const PARTS = [
   {
-    name: "Private AI Workspace",
+    name: "Private assistant",
     text: "For questions your team now answers by searching folders or asking the colleague who has been there longest.",
     starter: "One source, up to 50 documents, up to 10 people",
     points: [
@@ -20,6 +20,24 @@ const PARTS = [
       "A weekly check on how many it got right",
     ],
   },
+  {
+    name: "Cloud infrastructure",
+    text: "For firms whose Microsoft 365 and Azure grew by accident: old accounts, shared mailboxes nobody owns, folders anyone can open.",
+    starter: "One part put in order: sign-in, sharing or backups",
+    points: [
+      "Set up in your own tenant, in the EU",
+      "Written down so your IT partner can maintain it",
+    ],
+  },
+  {
+    name: "Cyber security",
+    text: "For the settings that stop most break-ins at a small firm: sign-in, devices, sharing and backups.",
+    starter: "A baseline check of your tenant, with a list to fix",
+    points: [
+      "Measured against Microsoft’s own recommendations",
+      "The riskiest gaps first, in plain language",
+    ],
+  },
 ];
 
 export function Parts() {
@@ -27,7 +45,7 @@ export function Parts() {
     <section>
       <Container className="flex flex-col gap-14 py-28">
         <h2 className="type-title">
-          <Words>Two parts. Start with either.</Words>
+          <Words>Four parts. Start with any of them.</Words>
         </h2>
         <div className="rvs grid gap-x-20 gap-y-14 md:grid-cols-2">
           {PARTS.map((p) => (

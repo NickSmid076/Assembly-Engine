@@ -11,7 +11,7 @@ export function Burst() {
         return (
           <span
             key={i}
-            className="burst absolute size-2.5 bg-signal"
+            className="burst absolute size-2.5 rounded-full bg-signal"
             style={{
               "--x": `${Math.round(Math.cos(angle) * reach)}px`,
               "--y": `${Math.round(Math.sin(angle) * reach)}px`,

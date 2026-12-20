@@ -6,9 +6,10 @@ import { lit } from "@/lib/use-stage";
 import { useHero } from "./logic";
 
 const OUT = [
-  "M600 170 C680 170 680 50 760 50",
-  "M600 170 L760 170",
-  "M600 170 C680 170 680 290 760 290",
+  "M600 170 C680 170 680 38 760 38",
+  "M600 170 C680 170 680 126 760 126",
+  "M600 170 C680 170 680 214 760 214",
+  "M600 170 C680 170 680 302 760 302",
 ];
 
 export function HeroStage() {
@@ -55,7 +56,7 @@ export function HeroStage() {
         {v.tiles.map((t) => (
           <div
             key={t.label}
-            className="node flex flex-col justify-center gap-0.5 rounded-lg border-[1.5px] bg-white px-5 max-graph:py-3 graph:absolute graph:left-190 graph:h-21 graph:w-85"
+            className="node flex flex-col justify-center gap-0.5 rounded-lg border-[1.5px] bg-white px-5 max-graph:py-3 graph:absolute graph:left-190 graph:h-19 graph:w-85"
             data-lit={lit(t.border)}
             style={{ top: t.top, borderColor: t.border }}
           >
@@ -72,7 +73,7 @@ export function HeroStage() {
         ))}
       </div>
       <p className="mt-5 text-[14px] text-ink-600">
-        Six everyday situations, each matched to the service that deals with it.
+        Eight everyday situations, each matched to the service that deals with it.
         The outcomes are examples.
       </p>
     </Window>

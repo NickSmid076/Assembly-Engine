@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { Blob } from "@/components/ui/blob";
 import { Container } from "@/components/ui/container";
 import { DemoNote, PauseButton } from "@/components/ui/stage";
 import { cn } from "@/lib/cn";
@@ -57,10 +58,24 @@ export function Sheet({
     <div className="sm:px-3">
       <div
         className={cn(
-          "sm:rounded-lg",
+          "relative isolate overflow-clip sm:rounded-sheet",
           tone === "sky" ? "bg-sky" : "dark bg-ink text-on-dark",
         )}
       >
+        <Blob
+          shape={tone === "sky" ? 0 : 2}
+          className={cn(
+            "-top-[18%] -right-[8%] -z-10 w-[min(62%,820px)]",
+            tone === "sky" ? "text-white/45" : "text-raised/70",
+          )}
+        />
+        <Blob
+          shape={1}
+          className={cn(
+            "-bottom-[22%] -left-[10%] -z-10 w-[min(48%,620px)]",
+            tone === "sky" ? "text-tint/80" : "text-raised/45",
+          )}
+        />
         {children}
       </div>
     </div>

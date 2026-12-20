@@ -25,8 +25,9 @@ export function Hero() {
           </Words>
         </h1>
         <p className="max-w-140 text-[19px] leading-[1.5] text-ink-600">
-          AI agents that chase, read, check and file inside your own Microsoft
-          365. Your people approve every step.
+          Custom agents and automation inside your own, secured Microsoft
+          cloud. And websites that get your firm found, on Google and in AI
+          answers.
         </p>
         <div className="flex flex-wrap gap-3">
           <ButtonLink size="lg" href="/free-ai-scan">

@@ -7,7 +7,7 @@ export function Services() {
     <section id="services">
       <Container className="flex flex-col gap-12 py-24">
         <h2 className="type-title max-w-190">
-          <Words>Three ways to start, each from €500.</Words>
+          <Words>Four ways to start. Each one starts small.</Words>
         </h2>
         <ServicesStage />
       </Container>

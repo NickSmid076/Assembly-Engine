@@ -2,12 +2,12 @@ import { Faq as Questions } from "@/components/shared/faq";
 
 const ITEMS = [
   [
-    "Do we need all three?",
-    "No. Most firms start with one. They share the same base, so adding a second later is quicker.",
+    "Do we need all four?",
+    "No. Most firms start with one. The three AI services share the same base, so adding a second later is quicker.",
   ],
   [
     "What does the €500 starter buy?",
-    "A small, working piece: one task, one document type or one policy. It runs in your own environment, and the amount counts toward a full build within 60 days.",
+    "For the three AI services, a small, working piece: one task, one document type or one policy. It runs in your own environment, and the amount counts toward a full build within 60 days.",
   ],
   [
     "What does a full build cost?",

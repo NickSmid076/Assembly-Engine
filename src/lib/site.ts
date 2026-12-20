@@ -10,19 +10,24 @@ export const SITE = {
 
 export const SERVICES = [
   {
-    label: "Back-Office Agents",
-    href: "/services/back-office-agents",
-    text: "Routine office tasks, done and ready for approval",
+    label: "Custom Agents and Automation",
+    href: "/services/custom-agents-and-automation",
+    text: "Agents and automations built around your own work",
   },
   {
-    label: "Private AI Workspace",
-    href: "/services/private-ai-workspace",
-    text: "Answers from your own files, with the source",
+    label: "Microsoft Cloud and Security",
+    href: "/services/microsoft-cloud-and-security",
+    text: "A custom Microsoft 365 and Azure workspace, secured",
   },
   {
     label: "AI Governance",
     href: "/services/ai-governance",
     text: "An AI policy, a tool register and the EU AI Act",
+  },
+  {
+    label: "Web Design and Development",
+    href: "/services/web-design-and-development",
+    text: "Websites, SEO, AI findability and ads",
   },
 ];
 
@@ -57,7 +62,6 @@ export const NAV: (NavLink & { match: string; items?: NavLink[] })[] = [
 /** Linked from the site but not designed or written yet. Served with noindex. */
 export const PENDING: Record<string, string> = {
   "sample-report": "Sample scan report",
-  "web-design-and-branding": "Web design and branding",
   terms: "Terms",
   "ai-transparency": "AI transparency",
   "dpa-template": "DPA template",

@@ -35,7 +35,7 @@ function Share({
         {Array.from({ length: 100 }, (_, i) => {
           const start = 18 + ((i - from) / (to - from)) * 24;
           return (
-            <span key={i} className="relative h-12 flex-1 bg-ink-100">
+            <span key={i} className="relative h-12 flex-1 overflow-clip rounded-full bg-ink-100">
               {i < to && (
                 <span
                   className={cn(

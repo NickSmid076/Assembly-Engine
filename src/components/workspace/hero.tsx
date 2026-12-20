@@ -6,16 +6,16 @@ import { HeroStage } from "./hero-stage";
 export function Hero() {
   return (
     <PageHero
-      title="Ask your files anything, privately"
-      text="A private assistant that answers from your own procedures and client files, and reads incoming documents for you."
+      title="Your Microsoft workspace, built and secured"
+      text="A custom Microsoft 365 and Azure workspace: a private assistant that answers from your own files, with the cloud infrastructure and security underneath set up properly."
       actions={
         <>
           <ButtonLink size="lg" href="/free-ai-scan">
             Free AI scan
             <ArrowRight aria-hidden size={18} />
           </ButtonLink>
-          <ButtonLink variant="outline" size="lg" href="#documents">
-            See it read a document
+          <ButtonLink variant="outline" size="lg" href="#security">
+            See a security check
           </ButtonLink>
         </>
       }
