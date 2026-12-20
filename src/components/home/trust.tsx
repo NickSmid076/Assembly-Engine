@@ -21,7 +21,7 @@ export function Trust() {
   return (
     <section id="trust">
       <div className="p-0 sm:px-3">
-        <div className="dark bg-ink text-on-dark sm:rounded-lg">
+        <div className="dark bg-ink text-on-dark sm:rounded-sheet">
           <Container className="flex flex-col gap-14 py-24">
             <div className="flex flex-col gap-6">
               <h2 className="type-display max-w-220">

@@ -16,7 +16,7 @@ export function FeaturedTiles() {
             <span
               key={i}
               className={cn(
-                "aspect-square rounded-sm",
+                "aspect-square rounded-full",
                 person ? "bg-ink" : "tile bg-signal",
               )}
               style={{ animationDelay: `${((i * 15) % 39) / 10}s` }}

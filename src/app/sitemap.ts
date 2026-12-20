@@ -5,9 +5,10 @@ import { INDUSTRIES, SITE } from "@/lib/site";
 const PATHS = [
   "",
   "/services",
-  "/services/back-office-agents",
-  "/services/private-ai-workspace",
+  "/services/custom-agents-and-automation",
+  "/services/microsoft-cloud-and-security",
   "/services/ai-governance",
+  "/services/web-design-and-development",
   ...INDUSTRIES.map((i) => i.href),
   "/free-ai-scan",
   "/insights",

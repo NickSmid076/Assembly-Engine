@@ -31,12 +31,12 @@ export function Absent() {
         </h2>
         <Facts items={[...ITEMS]} />
         <p className="text-[16px] text-ink-600">
-          Looking for the earlier web design and branding work?{" "}
+          Looking for web design, SEO or ads?{" "}
           <Link
             className="font-semibold text-signal underline underline-offset-4 hover:text-signal-hover"
-            href="/web-design-and-branding"
+            href="/services/web-design-and-development"
           >
-            It has its own page
+            It is a service of its own
           </Link>
           .
         </p>

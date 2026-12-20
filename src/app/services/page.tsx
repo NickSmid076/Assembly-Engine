@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/site";
 
 export const metadata = pageMeta(
   "Services",
-  "Back-office agents, a private AI workspace and AI governance. Start from the problem and see which one fits.",
+  "Custom agents and automation, a secured Microsoft cloud workspace, AI governance, and web design with SEO and ads. Start from the problem and see which one fits.",
   "/services",
 );
 

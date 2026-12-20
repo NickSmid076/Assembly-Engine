@@ -193,14 +193,14 @@ export default function Page() {
             scope: "Scope: policy, register and a 45-minute team session.",
           },
           {
-            service: "Private AI Workspace",
+            service: "Microsoft Cloud and Security",
             title: "Ask your own files.",
             text: "A private assistant on one source, such as your proposals or your handbook, with the page it used.",
             scope:
               "Scope: one source, one team, answers with a link to the document.",
           },
           {
-            service: "Back-Office Agents",
+            service: "Custom Agents and Automation",
             title: "Hand over one task.",
             text: "One routine job, such as onboarding documents or timesheet checks, with approval built in.",
             scope: "Scope: one task, one team, every result approved by you.",

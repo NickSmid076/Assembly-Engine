@@ -14,6 +14,14 @@ const ITEMS = [
     "Not for a starter. We pick one source that is in reasonable shape. The scan tells you which folders would need work before a wider rollout.",
   ],
   [
+    "Do you replace our IT partner?",
+    "No. Most firms keep their IT partner for laptops, licences and daily support. We build and secure the cloud environment and write it down so both of you can work with it.",
+  ],
+  [
+    "Is the security check a penetration test?",
+    "No. It compares your settings with Microsoft’s own recommendations and lists what to fix first. It is not a penetration test and not a certification, though it helps you prepare for both.",
+  ],
+  [
     "Can it read scans and photos?",
     "Usually, if a person can read them. Poor scans are flagged and passed to a colleague.",
   ],
@@ -21,6 +29,6 @@ const ITEMS = [
 
 export function Faq() {
   return (
-    <Questions title="Questions about the workspace." items={[...ITEMS]} />
+    <Questions title="Questions about cloud and security." items={[...ITEMS]} />
   );
 }

@@ -1,6 +1,7 @@
 import { Hero } from "@/components/home/hero";
 import { Questions } from "@/components/home/questions";
 import { Numbers } from "@/components/home/numbers";
+import { Web } from "@/components/home/web";
 import { Services } from "@/components/home/services";
 import { Trust } from "@/components/home/trust";
 import { Process } from "@/components/home/process";
@@ -17,6 +18,7 @@ export default function Page() {
       <Hero />
       <Questions />
       <Numbers />
+      <Web />
       <Services />
       <Trust />
       <Process />

@@ -4,8 +4,8 @@ const ROWS = [
   {
     price: "€500",
     when: "1 to 3 weeks",
-    name: "Starter: one task",
-    text: "One routine task automated in your own environment, with approval built in. Counts toward a full build within 60 days.",
+    name: "Starter: one task or one automation",
+    text: "One routine task handed to an agent, or one automation between two systems, in your own environment. Counts toward a full build within 60 days.",
   },
   {
     price: "Fixed",

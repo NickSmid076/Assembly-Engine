@@ -6,8 +6,8 @@ import { HeroStage } from "./hero-stage";
 export function Hero() {
   return (
     <PageHero
-      title="Routine work, handed to an agent"
-      text="An AI agent takes one routine task, does the steps inside your own systems and stops when a person needs to decide."
+      title="Agents and automation, built around your work"
+      text="Custom agents and automations for the routine steps in your office. They run inside your own systems and stop when a person needs to decide."
       actions={
         <>
           <ButtonLink size="lg" href="/free-ai-scan">

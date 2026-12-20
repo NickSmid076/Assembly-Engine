@@ -22,6 +22,10 @@ const FAQ = [
     "No. We build on what you already license and add what those tools leave out: your procedures, your documents and your approval steps.",
   ],
   [
+    "Do you also build websites?",
+    "Yes. Website fixes, new websites, findability on Google and in AI answers, and ads are one service with four packages. The Energielabel Breda site is an example.",
+  ],
+  [
     "What happens if you stop?",
     "You keep everything. Code, configuration and documentation live in your tenant and are yours after the final payment.",
   ],

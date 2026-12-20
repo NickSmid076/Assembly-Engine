@@ -25,6 +25,12 @@ const RULES: Row[] = [
   ["Summarising a contract with client data", "private workspace only", WARN],
   ["New AI tool a colleague wants to try", "ask first, 1-day answer", ASK],
 ];
+const WEB: Row[] = [
+  ["Homepage on a phone", "loads in 1.8 seconds", OK],
+  ["Search: bookkeeper for freelancers", "position 3", OK],
+  ["AI assistant asked for a bookkeeper nearby", "your firm named", OK],
+  ["Contact form on the prices page", "fixed, was sending nothing", WARN],
+];
 
 function Rows({ rows }: { rows: Row[] }) {
   return (
@@ -132,7 +138,15 @@ export function ServicesStage() {
                 </p>
               </div>
               <Total value={0}>
-                files sent outside your Microsoft 365 to answer it
+                files sent outside your Microsoft tenant to answer it
+              </Total>
+            </>
+          )}
+          {v.isWeb && (
+            <>
+              <Rows rows={WEB} />
+              <Total value={v.enquiries}>
+                enquiries through the website this month
               </Total>
             </>
           )}

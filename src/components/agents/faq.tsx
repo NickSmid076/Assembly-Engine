@@ -2,6 +2,10 @@ import { Faq as Questions } from "@/components/shared/faq";
 
 const ITEMS = [
   [
+    "Do we always need AI?",
+    "No. If fixed rules do the job, an automation is cheaper and more predictable. An agent is for steps that need reading or judgement. The free scan tells you which one fits.",
+  ],
+  [
     "What if the agent makes a mistake?",
     "It will, sometimes, like a new colleague. That is why nothing leaves without approval, and why it flags what it is unsure about instead of guessing.",
   ],
@@ -20,5 +24,5 @@ const ITEMS = [
 ] as const;
 
 export function Faq() {
-  return <Questions title="Questions about agents." items={[...ITEMS]} />;
+  return <Questions title="Questions about agents and automation." items={[...ITEMS]} />;
 }

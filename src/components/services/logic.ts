@@ -33,16 +33,27 @@ const ITEMS: [string, number, string][] = [
     2,
     "Register made: 6 tools, 1 to replace",
   ],
+  [
+    "“Nobody finds us on Google.”",
+    3,
+    "A page per service and per town, now found for both",
+  ],
+  [
+    "“ChatGPT recommends our competitor.”",
+    3,
+    "Pages rewritten so AI assistants can quote them",
+  ],
 ];
 const TILES = [
-  ["Back-Office Agents", "Does the routine steps of one task"],
-  ["Private AI Workspace", "Answers from your own files"],
+  ["Custom Agents and Automation", "Does the routine steps of a task"],
+  ["Microsoft Cloud and Security", "Your files answered, your tenant locked"],
   ["AI Governance", "Clear rules for using AI"],
+  ["Web Design and Development", "Gets your firm found and chosen"],
 ];
 
 export function useHero() {
   const s = useStage();
-  const [text, target, result] = ITEMS[Math.floor(s.sec / 3) % 6];
+  const [text, target, result] = ITEMS[Math.floor(s.sec / 3) % ITEMS.length];
   const phase = s.reduce ? 2 : s.sec % 3;
   const hit = TILES.map((_, i) => i === target && phase >= 1);
   return {
@@ -57,30 +68,31 @@ export function useHero() {
       sub: hit[i] ? result : sub,
       border: hit[i] ? L.green : L.line,
       subColor: hit[i] ? L.text : L.muted,
-      top: 8 + 120 * i,
+      top: 88 * i,
     })),
   };
 }
 
-const AGENTS = "/services/back-office-agents";
-const WORKSPACE = "/services/private-ai-workspace";
+const AGENTS = "/services/custom-agents-and-automation";
+const WORKSPACE = "/services/microsoft-cloud-and-security";
 const GOVERNANCE = "/services/ai-governance";
+const WEB = "/services/web-design-and-development";
 const PROBLEMS: [string, string, string, string][] = [
   [
     "We spend hours chasing missing documents",
-    "Back-Office Agents",
+    "Custom Agents and Automation",
     "An agent sees what is missing per client, drafts the reminders and tracks what came in. Your team approves each one.",
     AGENTS,
   ],
   [
     "Invoices are typed over by hand",
-    "Back-Office Agents",
+    "Custom Agents and Automation",
     "An agent reads each invoice, proposes the coding and prepares the booking. A colleague checks the ones it is unsure about.",
     AGENTS,
   ],
   [
     "Nobody can find what we agreed with a client",
-    "Private AI Workspace",
+    "Microsoft Cloud and Security",
     "A private assistant searches your own files and answers with the page it came from.",
     WORKSPACE,
   ],
@@ -102,18 +114,31 @@ const PROBLEMS: [string, string, string, string][] = [
     "A register of the tools you use and what each may touch, ready to show when someone asks.",
     GOVERNANCE,
   ],
+  [
+    "Nobody finds us on Google",
+    "Findability: SEO and GEO",
+    "A page per service and per town, technical SEO and structured data, so Google and AI assistants both know what you do.",
+    WEB,
+  ],
+  [
+    "Our website looks dated and the form is broken",
+    "Website fixes",
+    "A list of what is wrong, a fixed price, and the fixes made on the site you already have. A new site only if it is needed.",
+    WEB,
+  ],
 ];
 
 export function useCompare() {
   const s = useStage();
   const [picked, setPicked] = useState<number | null>(null);
-  const active = picked ?? (s.reduce ? 0 : Math.floor(s.sec / 4) % 6);
+  const active = picked ?? (s.reduce ? 0 : Math.floor(s.sec / 4) % PROBLEMS.length);
   const [, prService, prWhy, prHref] = PROBLEMS[active];
   return {
     ...s,
     prService,
     prWhy,
     prHref,
+    prPrice: prHref === WEB ? "Fixed price up front" : "Starter from €500",
     probs: PROBLEMS.map(([label], i) => {
       const on = i === active;
       return {

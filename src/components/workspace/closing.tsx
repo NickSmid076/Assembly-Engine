@@ -3,8 +3,8 @@ import { Closing as Last } from "@/components/shared/closing";
 export function Closing() {
   return (
     <Last
-      title="Which question does your team ask most often?"
-      text="Bring it to the free scan. We check whether your files can answer it, and what a starter would look like."
+      title="How well is your Microsoft tenant set up?"
+      text="Bring it to the free scan. We look at what your files can answer and where the security gaps are, and what a starter would look like."
     />
   );
 }

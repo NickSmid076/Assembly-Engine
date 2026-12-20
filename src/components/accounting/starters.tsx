@@ -6,7 +6,7 @@ export function Starters() {
       title="Three starters for your firm. €500 each."
       items={[
 {
-    service: "Back-Office Agents",
+    service: "Custom Agents and Automation",
     title: "Chase one kind of document.",
     text: "An agent that requests one missing document type from your clients and tracks what has come in.",
     scope:

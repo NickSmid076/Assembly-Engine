@@ -7,7 +7,7 @@ export function Hero() {
   return (
     <PageHero
       title="Pick the work you want gone"
-      text="Agents for routine tasks, a private assistant for your files, and clear AI rules. All inside your own Microsoft 365."
+      text="Custom agents and automation, a secured Microsoft workspace, clear AI rules, and a website that gets your firm found."
       actions={
         <>
           <ButtonLink size="lg" href="/free-ai-scan">

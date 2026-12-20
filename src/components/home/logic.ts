@@ -3,20 +3,20 @@ import { C, useStage } from "@/lib/use-stage";
 
 const SERVICES = [
   {
-    label: "Back-Office Agents",
-    href: "/services/back-office-agents",
+    label: "Custom Agents and Automation",
+    href: "/services/custom-agents-and-automation",
     window: "Today, 14:10",
-    title: "Hand over the chasing.",
+    title: "Hand over the routine.",
     blurb:
-      "One task goes to an AI agent. It does the routine steps, your team approves.",
+      "Agents and automations built around your own work. They do the steps, your team approves.",
   },
   {
-    label: "Private AI Workspace",
-    href: "/services/private-ai-workspace",
-    window: "Ask your files",
-    title: "Ask your own files anything.",
+    label: "Microsoft Cloud and Security",
+    href: "/services/microsoft-cloud-and-security",
+    window: "Your Microsoft tenant",
+    title: "A workspace that is yours, and locked.",
     blurb:
-      "A private assistant that knows your procedures and reads your documents for you.",
+      "A custom Microsoft 365 and Azure workspace with a private assistant, and the security settings that keep client data in.",
   },
   {
     label: "AI Governance",
@@ -26,18 +26,28 @@ const SERVICES = [
     blurb:
       "A policy people read, a register of what you use, and AI Act readiness.",
   },
+  {
+    label: "Web Design and Development",
+    href: "/services/web-design-and-development",
+    window: "Website, this month",
+    title: "Get found, and get the call.",
+    blurb:
+      "A website built to be found on Google and in AI answers, with ads when you want more.",
+  },
 ];
 
 export function useServices() {
   const s = useStage();
   const [picked, setPicked] = useState<number | null>(null);
-  const active = picked ?? (s.reduce ? 0 : Math.floor(s.sec / 7) % 3);
+  const active = picked ?? (s.reduce ? 0 : Math.floor(s.sec / 7) % 4);
   return {
     ...s,
     windowTitle: SERVICES[active].window,
     isAgents: active === 0,
     isWorkspace: active === 1,
     isGov: active === 2,
+    isWeb: active === 3,
+    enquiries: 14 + (Math.floor(s.sec / 6) % 5),
     handled: 36 + (s.sec % 24),
     svcs: SERVICES.map((v, i) => ({
       ...v,
