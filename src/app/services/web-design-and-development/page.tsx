@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/site";
 
 export const metadata = pageMeta(
   "Web Design and Development",
-  "Website fixes, new websites, findability on Google and in AI answers, and Google and social ads. Four packages, each at a price agreed up front.",
+  "Website fixes, new websites, findability on Google and in AI answers, and Google and social ads. Four packages, from €50 to €500.",
   "/services/web-design-and-development",
 );
 

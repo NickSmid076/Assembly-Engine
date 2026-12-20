@@ -12,7 +12,7 @@ export const PACKAGES = [
       "Speed, mobile layout, forms and outdated pages",
       "Measured before and after",
     ],
-    price: "Fixed price per fix list",
+    price: "Up to €50",
   },
   {
     name: "Website design and development",
@@ -24,7 +24,7 @@ export const PACKAGES = [
       "Text per service, and a form that reaches your inbox",
       "Next.js or WordPress, in your own name",
     ],
-    price: "Fixed price in writing",
+    price: "€250",
   },
   {
     name: "Findability: SEO and GEO",
@@ -36,7 +36,7 @@ export const PACKAGES = [
       "Pages per service and per town",
       "Answers that AI assistants can read and quote",
     ],
-    price: "Monthly",
+    price: "€350",
   },
   {
     name: "Paid advertising",
@@ -48,6 +48,6 @@ export const PACKAGES = [
       "A landing page that matches each ad",
       "A monthly report: spend, enquiries, cost per enquiry",
     ],
-    price: "Monthly, ad budget separate",
+    price: "€500, ad budget separate",
   },
 ];

@@ -23,7 +23,7 @@ const ITEMS = [
   ],
   [
     "What does it cost?",
-    "That depends on the package and the state of your site. You get a fixed price in writing before any work starts.",
+    "Website fixes cost up to €50, a new website €250, findability €350 and advertising €500, with the ad budget on top. You get the price in writing before any work starts.",
   ],
 ] as const;
 

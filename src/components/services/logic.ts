@@ -138,7 +138,7 @@ export function useCompare() {
     prService,
     prWhy,
     prHref,
-    prPrice: prHref === WEB ? "Fixed price up front" : "Starter from €500",
+    prPrice: prHref === WEB ? "Packages from €50 to €500" : "Starter from €500",
     probs: PROBLEMS.map(([label], i) => {
       const on = i === active;
       return {
